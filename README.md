@@ -6,7 +6,9 @@
 
 Search English PDFs and text files, compare two local readers, and inspect the source of an answer or a refusal. Results report how many useful answers a stricter policy gives up.
 
-**Try the interactive replay** · [Download the project ZIP](https://github.com/Prinxessa/EvidenceQA/archive/refs/heads/main.zip), extract it and open `docs/index.html`. Switch between complete, incomplete and missing evidence, then adjust the threshold on saved predictions. No Python installation required.
+**[Open the live demo](https://prinxessa.github.io/EvidenceQA/)** · [Inspect individual decisions](https://prinxessa.github.io/EvidenceQA/comparison.html#explore)
+
+**Offline replay** · [Download the project ZIP](https://github.com/Prinxessa/EvidenceQA/archive/refs/heads/main.zip), extract it and open `docs/index.html`. Switch between complete, incomplete and missing evidence, then adjust the threshold on saved predictions. No Python installation required.
 
 <details>
 <summary>Preview an answer with a highlighted source (earlier MiniLM interface)</summary>
@@ -90,7 +92,7 @@ The original 520-example English sample is in research/evaluation.json. The 400 
 
 ## Static demo
 
-Run `python build_demo.py` after changing the replay pages. Serve only `docs/` for a static demo, for example with `python -m http.server 8080 --bind 127.0.0.1 --directory docs`. Open http://127.0.0.1:8080/. Keep the live Flask app local.
+The question explorer pairs saved candidates with the original SQuAD references. Rebuild its labels with `python extract_questions.py /path/to/dev-v2.0.json`, then run `python build15.py`. Run `python build_demo.py` after changing the replay pages. Serve only `docs/` for a static demo, for example with `python -m http.server 8080 --bind 127.0.0.1 --directory docs`. Open http://127.0.0.1:8080/. Keep the live Flask app local.
 
 ## GitHub setup
 

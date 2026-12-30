@@ -2,6 +2,9 @@
 <style>
 body{font:16px/1.55 system-ui;color:#153e36;background:#f7f6ef;width:min(94%,1050px);margin:4vh auto}h1,h2{font:normal clamp(30px,4vw,48px)/1.1 Georgia;letter-spacing:-.025em}h2{font-size:27px}section{margin:20px 0;padding:3%;background:white;border:1px solid #d8e0da;border-radius:18px;overflow:auto}
 table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:11px 7px;text-align:right;border-bottom:1px solid #dee7de}td:first-child,th:first-child{text-align:left}tbody tr:last-child{background:#ebf6ee}small{display:block;color:#52655f}button{font:inherit;padding:9px 18px;border:0;background:#116253;color:white;border-radius:22px;cursor:pointer}input{accent-color:#116253;width:55%}svg{max-width:100%;display:block}a{color:inherit}td{white-space:nowrap}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}select{font:inherit;color:inherit;background:white;border:1px solid #96afa6;border-radius:8px;padding:8px;max-width:100%}
+#example{background:#f3f6f1;border-left:4px solid #116253;padding:16px;margin:16px 0;overflow-wrap:anywhere}
+#example h3{margin:6px 0;font-size:1.2rem}#example p{margin:6px 0}button:disabled{opacity:.45;cursor:default}
 </style>
 <b>EvidenceQA　 /　 Reader comparison</b>
 <h1>How much should a reader answer?</h1>
@@ -16,6 +19,15 @@ table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:ta
 <p id=summary></p>
 <svg viewBox="0 0 820 235" role="img" aria-label="Accuracy and coverage by threshold"></svg>
 <small>Green shows correct decisions. Rust shows questions answered. Each curve spans thresholds −25 to 25. The vertical marker follows the slider. Moving it explores the held-out examples and does not recalibrate the models.</small></section>
+<section id="explore"><h2>Which answers changed?</h2>
+<p>Compare the slider above with a cutoff of zero. A reader returns its candidate only when the margin exceeds the cutoff.</p>
+<div class="tools"><select id="reader" aria-label="Reader"><option>RoBERTa</option><option>MiniLM</option></select>
+<select id="filter" aria-label="Decision filter"><option value="change">Changed decisions</option><option value="avoid">Unsupported answers avoided</option><option value="lost">Correct answers lost</option><option value="all">All questions</option></select>
+<button id="reset">Reset to 2</button></div>
+<div id="example" aria-live="polite"></div>
+<div class="tools"><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></div>
+<p><small>Exact match uses normalized reference answers. A refusal on an answerable question can also hide a wrong candidate. “Unsupported” refers only to the supplied paragraph.</small></p>
+<small>Questions and references from <a href="https://rajpurkar.github.io/SQuAD-explorer/">SQuAD 2.0</a> by Rajpurkar, Jia and Liang. Selected and paired with model predictions under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></section>
 <section><h2>How certain is the difference?</h2><div id=pairs></div>
 <small>Paired changes in correct decisions, in percentage points. 5,000 article bootstrap samples and 10,000 two-sided random sign changes at article level. Exploratory p-values are unadjusted for multiple comparisons. Thresholds stay fixed.</small></section>
 <section><h2>Runtime on this Mac</h2><div id=runtime></div><small>Single-question time includes tokenization and span selection. Loading, retrieval and file parsing are excluded. Some jobs overlapped, so these timings are approximate. Peak RSS measures the whole benchmark process.</small></section>
@@ -40,5 +52,36 @@ for(let [k,color] of [['accuracy','#0f7058'],['coverage','#bb522f']])shape('poly
 let m=x+(t+25)*6.8;shape('line',{x1:m,x2:m,y1:33,y2:196,stroke:'#192d24','stroke-dasharray':'4 3'})
 for(let v of [-25,0,25])shape('text',{x:x+6.8*(v+25),y:220,'text-anchor':'middle'},v)
 }}
-get('slider').oninput=draw;draw()
+let position=0
+function inspect(){
+  const t=Number(get('slider').value), name=get('reader').value, filter=get('filter').value
+  const matches=data.cases.filter(c=>{
+    const [m,,correct]=c[name]
+    if(filter==='avoid')return m>0 && m<=t && !c.refs.length
+    if(filter==='lost')return m>0 && m<=t && c.refs.length && correct
+    return filter==='all' || (m>0)!==(m>t)
+  })
+  const box=get('example')
+  box.replaceChildren()
+  get('prev').disabled=position===0
+  get('next').disabled=position+1>=matches.length
+  get('count').textContent=matches.length?(position+1)+' of '+matches.length:'0 matches'
+  if(!matches.length){
+    add(box,'p','No matches here. Raise the cutoff above zero or select All questions.')
+    return
+  }
+  const c=matches[position], [m,answer,correct]=c[name]
+  const decision=cut=>m>cut?(correct?'Correct answer':'Incorrect answer'):(c.refs.length?'Refused an answerable question':'Correct refusal')
+  add(box,'small',c.title.replaceAll('_',' ')+' · '+name+' · margin '+m.toFixed(3))
+  add(box,'h3',c.q)
+  add(box,'p','Reference · '+(c.refs.join(' / ') || 'No answer in this paragraph'))
+  add(box,'p','Candidate · '+answer)
+  add(box,'strong','At 0 · '+decision(0)+' → At '+t+' · '+decision(t))
+}
+function update(){position=0;draw();inspect()}
+get('slider').oninput=get('reader').onchange=get('filter').onchange=update
+get('reset').onclick=()=>{get('slider').value=2;update()}
+get('prev').onclick=()=>{position--;inspect()}
+get('next').onclick=()=>{position++;inspect()}
+update()
 </script></html>

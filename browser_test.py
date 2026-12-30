@@ -46,6 +46,9 @@ with sync_playwright() as s:
     print("Browser QA passed", flush=True)
     p.locator('a[href="/comparison"]').click()
     p.wait_for_selector("tbody tr")
+    for choice, count in [("avoid", 68), ("lost", 37), ("all", 2000)]:
+        p.locator("#filter").select_option(choice)
+        assert p.locator("#count").inner_text() == f"1 of {count}"
     p.go_back()
     p.locator('a[href="/dashboard"]').click()
     p.wait_for_selector("tbody tr")
