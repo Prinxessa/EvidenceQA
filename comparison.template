@@ -29,6 +29,12 @@ table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:ta
 <div class="tools"><button id="prev">← Previous</button><span id="count"></span><button id="next">Next →</button></div>
 <p><small>Exact match uses normalized reference answers. A refusal on an answerable question can also hide a wrong candidate. “Unsupported” refers only to the supplied paragraph.</small></p>
 <small>Questions and references from <a href="https://rajpurkar.github.io/SQuAD-explorer/">SQuAD 2.0</a> by Rajpurkar, Jia and Liang. Selected and paired with model predictions under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</small></section>
+<section id="retrieval"><h2>Did hybrid search find better sources?</h2>
+<p>In a separate retrieval test, both methods searched 743 paragraphs for the same 1,000 answerable questions. The correct paragraph appeared in the top three for 891 keyword searches and 908 hybrid searches.</p>
+<div class="tools"><select id="direction" aria-label="Source ranking changes"><option value="gain">Recovered sources</option><option value="loss">Lost sources</option></select>
+<button id="cycle">Next case →</button></div>
+<div id="change" aria-live="polite"></div>
+<small>Ranks describe the annotated paragraph. The reader predictions above use supplied passages. This comparison measures search only. <a href="https://github.com/Prinxessa/EvidenceQA/blob/main/research/Retrieval.md">Read the paired analysis</a></small></section>
 <section><h2>How certain is the difference?</h2><div id=pairs></div>
 <small>Paired changes in correct decisions, in percentage points. 5,000 article bootstrap samples and 10,000 two-sided random sign changes at article level. Exploratory p-values are unadjusted for multiple comparisons. Thresholds stay fixed.</small></section>
 <section><h2>Runtime on this Mac</h2><div id=runtime></div><small>Single-question time includes tokenization and span selection. Loading, retrieval and file parsing are excluded. Some jobs overlapped, so these timings are approximate. Peak RSS measures the whole benchmark process.</small></section>
@@ -40,6 +46,23 @@ get('cuts').textContent='Development cutoffs · MiniLM '+data.thresholds.MiniLM+
 for(let [name,r] of Object.entries(data.paired))add(get('pairs'),'p',name+' · '+r.points.toFixed(2)+' points · 95% interval ['+r.interval.join(', ')+'] · p = '+r.p.toFixed(4))
 for(let [name,r] of Object.entries(data.latency_ms))add(get('runtime'),'p',name+' · '+r.median+' ms median · '+r.p95+' ms at the 95th percentile · '+data.resources[name]+' MiB peak RSS')
 get('download').onclick=()=>{const keys=Object.keys(data.metrics[0]);const csv=[keys.join(','),...data.metrics.map(r=>keys.map(k=>Array.isArray(r[k])?r[k].join(' to '):r[k]).join(','))].join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='reader-comparison.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+let sourceIndex=0
+function sourceChange(){
+  const gain=get('direction').value==='gain'
+  const changes=data.cases.filter(c=>c.rank && Boolean(c.rank[0])!==gain && Boolean(c.rank[1])===gain)
+  const box=get('change')
+  box.replaceChildren()
+  if(!changes.length){add(box,'p','No changes in this category.');return}
+  sourceIndex%=changes.length
+  const c=changes[sourceIndex]
+  add(box,'p',(sourceIndex+1)+' of '+changes.length+' · '+c.title.replaceAll('_',' '))
+  add(box,'strong',c.q)
+  const label=n=>n?'rank '+n:'outside top three'
+  add(box,'p','Keyword · '+label(c.rank[0])+' → Hybrid · '+label(c.rank[1]))
+}
+get('cycle').onclick=()=>{sourceIndex++;sourceChange()}
+get('direction').onchange=()=>{sourceIndex=0;sourceChange()}
+sourceChange()
 function draw(){
 let t=Number(get('slider').value);get('value').value=t
 const svg=document.querySelector('svg');svg.replaceChildren();get('summary').replaceChildren()

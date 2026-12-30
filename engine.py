@@ -2,7 +2,7 @@ from pypdf.errors import PdfReadError
 from io import BytesIO
 
 from pypdf import PdfReader
-from sklearn.feature_extraction.text import TfidfVectorizer
+from retrieval import PassageIndex
 
 from models15 import model
 
@@ -33,23 +33,14 @@ def extract(name, raw):
 
 
 def search(q, chunks, k=3, threshold=0, name="mini", hybrid=False):
-    v = TfidfVectorizer(stop_words="english", sublinear_tf=True)
-    if not any(v.build_analyzer()(c["text"]) for c in chunks):
-        raise ValueError("No searchable words in the documents.")
-    x = v.fit_transform([c["text"] for c in chunks])
-    scores = (x @ v.transform([q]).T).toarray().ravel()
-    if hybrid:
-        from retrieval import hybrid_scores
-        scores = hybrid_scores([c["text"] for c in chunks], q, scores)
+    index = PassageIndex([c["text"] for c in chunks], hybrid)
     hits = []
-    for i in scores.argsort(kind="stable")[::-1][:k]:
-        if scores[i] <= 0:
-            break
+    for i, score in index.rank(q, k):
         c = chunks[i]
         r = model(name).predict(q, c["text"])
         if not r["answer"].strip() or c["text"][r["start"]:r["end"]] != r["answer"]:
             raise RuntimeError("Invalid source span")
-        hits.append(dict(**c, similarity=float(scores[i]), **r))
+        hits.append(dict(**c, similarity=score, **r))
     best = max(hits, key=lambda r: r["margin"], default=None)
     ok = bool(best and best["answer"].strip() and best["margin"] > threshold)
     return dict(

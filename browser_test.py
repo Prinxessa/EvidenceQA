@@ -49,6 +49,9 @@ with sync_playwright() as s:
     for choice, count in [("avoid", 68), ("lost", 37), ("all", 2000)]:
         p.locator("#filter").select_option(choice)
         assert p.locator("#count").inner_text() == f"1 of {count}"
+    assert "1 of 25" in p.locator("#change").inner_text()
+    p.locator("#direction").select_option("loss")
+    assert "1 of 8" in p.locator("#change").inner_text()
     p.go_back()
     p.locator('a[href="/dashboard"]').click()
     p.wait_for_selector("tbody tr")

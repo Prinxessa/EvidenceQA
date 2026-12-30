@@ -46,6 +46,14 @@ python app.py
 
 Open [EvidenceQA](http://127.0.0.1:8767). Use Control+C to stop. On the development Mac, ./Start.command also supports the previous virtual environment and local models stored outside Git. The first request for each model on a new machine needs access to Hugging Face. For offline use set QA_MODEL and QA_ROBERTA to directories containing the corresponding pinned checkpoint and tokenizer files. Supply only trusted files. The local Flask server is for personal use.
 
+## Does hybrid retrieval help?
+
+On 1,000 answerable SQuAD questions, hybrid search ranked the annotated paragraph first 79.9% of the time versus 77.6% for TF-IDF. Within three results it recovered 25 sources and lost eight, raising recall from 89.1% to 90.8%. This measures passage selection only. Keyword search remains the default pending end-to-end evaluation.
+
+[Inspect recovered and lost questions](https://prinxessa.github.io/EvidenceQA/comparison.html#retrieval) · [Paired intervals and limitations](research/Retrieval.md)
+
+Run `python search_report.py --check` offline to validate the saved results. To rerun both retrieval methods with MiniLM installed, use `python evaluate_search.py /path/to/dev-v2.0.json` with the [official SQuAD validation file](https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json), then `python search_report.py`, `python build15.py` and `python build_demo.py`. Review any changed ranks before updating the published numbers.
+
 ## Experimental search and verification
 
 Keyword search remains the default. Turn on **Experimental hybrid search** to combine TF-IDF (65%) with cosine similarity between averages of centered MiniLM token vectors (35%). Passages without shared keywords need a vector score of at least 0.32. This heuristic uses static token embeddings and can retrieve unrelated passages. It loads MiniLM even in RoBERTa mode.

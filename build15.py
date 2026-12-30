@@ -24,6 +24,10 @@ for key, name in [('mini','MiniLM'),('roberta','RoBERTa')]:
         assert sum(not c['refs'] for c in returned) == row['unsupported']
         assert 1000 - sum(bool(c['refs']) for c in returned) == row['missed']
         assert round(len(returned)/20, 2) == row['coverage']
+ranks = json.loads(Path('research/retrieval_ranks.json').read_text())
+for qid, rank in ranks['ranks'].items():
+    assert cases[qid]['title'] == rank['title'] and cases[qid]['refs']
+    cases[qid]['rank'] = [rank['keyword'], rank['hybrid']]
 summary['cases'] = list(cases.values())
 payload = json.dumps(summary, separators=(',', ':')).replace('<', r'\u003c')
 Path('Comparison.html').write_text(Path('comparison.template').read_text().replace('__SUMMARY__', payload))

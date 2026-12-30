@@ -1,0 +1,5005 @@
+{
+ "passages": 743,
+ "ranks": {
+  "5733266d4776f41900660712": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56ddde6b9a695914005b9628": {
+   "title": "Normans",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57113639a58dae1900cd6d1c": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300761947a6a140053cf9d": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5726400589a1e219009ac5ee": {
+   "title": "Ctenophora",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5737a9afc3c5551400e51f61": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572686ac5951b619008f75ad": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572667e2f1498d1400e8de90": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de3e414396321400ee26d9": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726378238643c19005ad313": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727478cf1498d1400e8f59d": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300c67947a6a140053cff3": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572f59b4a23a5019007fc589": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff35f947a6a140053ce68": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1fc57e3433e1400423230": {
+   "title": "Computational_complexity_theory",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "57267640f1498d1400e8e078": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c3e1e3433e140042314a": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57268f05dd62a815002e8990": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e17a7ccd28a01900c679a3": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573755afc3c5551400e51eb5": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d4c3bfed7b91900d45e35": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573020f7b2c2fd14005688f7": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263c78ec44d21400f3dc7e": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281c594b864d19001644a3": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff86004bcaa1900d76f67": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57266193dd62a815002e832d": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d26efb3d812140066d48f": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114667a58dae1900cd6d81": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274ca8dd62a815002e9aa7": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 3
+  },
+  "572a12386aef051400155234": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733ffa7d058e614000b6751": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572744aff1498d1400e8f58b": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725b33f6a3fe71400b89530": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114667a58dae1900cd6d82": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de17f9cffd8e1900b4b5e1": {
+   "title": "Normans",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "5730040f947a6a140053cf50": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263fd138643c19005ad37c": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573010fab2c2fd14005687da": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573007fab2c2fd140056876f": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "573776eec3c5551400e51eeb": {
+   "title": "Force",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "572ff430a23a5019007fcbad": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573007fab2c2fd140056876d": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274a1edd62a815002e9a9b": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff86004bcaa1900d76f69": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57335fcad058e614000b5972": {
+   "title": "Warsaw",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5728170d3acd2414000df444": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "573382d24776f41900660c39": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274971708984140094dbbb": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "570610b275f01819005e792e": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57275409708984140094dc36": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725c57a89a1e219009abe5e": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572fe288a23a5019007fcadb": {
+   "title": "Rhine",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "572ff673b2c2fd140056866b": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0e4b6aef051400155216": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57378862c3c5551400e51f22": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727490bdd62a815002e9a83": {
+   "title": "Private_school",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572822233acd2414000df558": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5734025d4776f419006616c3": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728f50baf94a219006a9e55": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57263eaa38643c19005ad373": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57094a79efce8f15003a7dc5": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725c337271a42140099d167": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57113639a58dae1900cd6d1a": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57339902d058e614000b5e72": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d2417fed7b91900d45c3f": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572751b4708984140094dc1f": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57275411dd62a815002e9b33": {
+   "title": "Construction",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "570603c475f01819005e7886": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e202e9e3433e1400423243": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "56de0ffd4396321400ee258d": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571126dfa58dae1900cd6cb2": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b62ecd28a01900c67aa6": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57376df3c3c5551400e51ed7": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff932a23a5019007fcbd9": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728facd4b864d1900165170": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572feddda23a5019007fcb5c": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572632ceec44d21400f3dc2f": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd5b1dd7acb1400e4c179": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe4a304bcaa1900d76e59": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737a25ac3c5551400e51f52": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c9348dd7acb1400e4c118": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fffb1b2c2fd14005686fc": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265e97708984140094c3c5": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57378c9b1c456719005744a8": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ce6655efbb31900334e34": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572982e76aef051400154f96": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff293947a6a140053ce52": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de1563cffd8e1900b4b5c4": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572647d0708984140094c14d": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302a3aa23a5019007fced3": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d6f02ca10214002da90e": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57265200708984140094c238": {
+   "title": "1973_oil_crisis",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "57268882f1498d1400e8e307": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711488ab654c5140001fc41": {
+   "title": "Steam_engine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57267d52708984140094c7db": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57298ef11d04691400779531": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302e45947a6a140053d230": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115e532419e314009555b1": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57280f974b864d1900164373": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097d63ed30961900e841fe": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274a8ff1498d1400e8f5bc": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "5711648850c2381900b54ac4": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572822233acd2414000df557": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57094a79efce8f15003a7dc4": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728223cff5b5019007d9dc7": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc3dedd7acb1400e4c147": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e19724cd28a01900c679f7": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57338255d058e614000b5c0e": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c3a685efbb31900334db4": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd5b1dd7acb1400e4c178": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711628a2419e314009555e1": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe393947a6a140053cdbe": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57275411dd62a815002e9b34": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728f50baf94a219006a9e57": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302e45947a6a140053d22f": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114667a58dae1900cd6d83": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572815d9ff5b5019007d9cbd": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299d1c1d04691400779584": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572987e46aef051400154fa5": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097141200fba1400367ffb": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274d1cdd62a815002e9aae": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1aff7cd28a01900c67a6c": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57377862c3c5551400e51ef5": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57376df3c3c5551400e51eda": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573368044776f41900660a29": {
+   "title": "Warsaw",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "56de52614396321400ee27fb": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57297ed93f37b31900478460": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572649d8f1498d1400e8db36": {
+   "title": "1973_oil_crisis",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57299d1c1d04691400779581": {
+   "title": "Prime_number",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5726431d271a42140099d7f6": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286ab72ca10214002da31e": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711669550c2381900b54ae2": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729efab3f37b319004785d1": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57339c16d058e614000b5ec5": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711651050c2381900b54acb": {
+   "title": "Steam_engine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572900f73f37b31900477f6c": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726385e271a42140099d797": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264228ec44d21400f3dcf9": {
+   "title": "Packet_switching",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "57113be3a58dae1900cd6d2b": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733f309d058e614000b6649": {
+   "title": "French_and_Indian_War",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5728151b4b864d190016442a": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a135daf94a219006aa7a1": {
+   "title": "Immune_system",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57268da7f1498d1400e8e39f": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274e145951b619008f87e7": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572908c13f37b31900477fc0": {
+   "title": "Immune_system",
+   "keyword": 2,
+   "hybrid": 0
+  },
+  "5728fc9e1d04691400778f11": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57286bf84b864d19001649d2": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572825a92ca10214002d9efe": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5726701add62a815002e84c8": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a096e6aef0514001551e4": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726887e708984140094c918": {
+   "title": "Ctenophora",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "572867543acd2414000df9a2": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573786b51c4567190057448e": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57283db6ff5b5019007d9fbd": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300761947a6a140053cf9c": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573382d24776f41900660c3b": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57268c01dd62a815002e8916": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286d7d4b864d19001649e4": {
+   "title": "University_of_Chicago",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5728683b3acd2414000df9b0": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5728202c4b864d19001644f0": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "573361404776f41900660940": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff932a23a5019007fcbd7": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728510f4b864d1900164936": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572807802ca10214002d9bfb": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc8815efbb31900334dee": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572fe1d404bcaa1900d76e37": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57265e11708984140094c3bb": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281bb84b864d190016449d": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726415bec44d21400f3dcd3": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572870b2ff5b5019007da224": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572756265951b619008f886d": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5727500f708984140094dbfe": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571c91c8dd7acb1400e4c10a": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571144d1a58dae1900cd6d6e": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737821cc3c5551400e51f1b": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57297547af94a219006aa45e": {
+   "title": "Prime_number",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572754fff1498d1400e8f660": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57060cc352bb891400689810": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705e3f252bb89140068966b": {
+   "title": "Southern_California",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "5728d9403acd2414000e001c": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57339902d058e614000b5e74": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57266e72f1498d1400e8df8d": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727c94bff5b5019007d954e": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cde695efbb31900334e18": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572872dd2ca10214002da37f": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e5224b864d1900165034": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572750e8dd62a815002e9af2": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a4b0f10f8ca1400304fd5": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274a8ff1498d1400e8f5bd": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "573792ee1c456719005744b9": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267ebfdd62a815002e872d": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572667e2f1498d1400e8de91": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ebcb3acd2414000e01d9": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57097b50200fba1400368050": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728fc2eaf94a219006a9eca": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57284e9fff5b5019007da152": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274a1edd62a815002e9a9a": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57377c98c3c5551400e51efc": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572982e66aef051400154f92": {
+   "title": "Prime_number",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "573766251c45671900574474": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728510f4b864d1900164938": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff890a23a5019007fcbd0": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57097d63ed30961900e841fc": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d2d68fed7b91900d45cbb": {
+   "title": "Victoria_(Australia)",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57265526708984140094c2c0": {
+   "title": "1973_oil_crisis",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57092322efce8f15003a7db2": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263eaa38643c19005ad372": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "570603c475f01819005e7884": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57273cca708984140094db36": {
+   "title": "Construction",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "571c8eb9dd7acb1400e4c0f7": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705f13d52bb8914006896f3": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57373d0cc3c5551400e51e88": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f4b41d0469140077968c": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b8f3e3433e14004230e8": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57297547af94a219006aa45b": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302e45947a6a140053d22e": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "571c7d55dd7acb1400e4c0c5": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57378e311c456719005744b0": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5726241189a1e219009ac2de": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725b76389a1e219009abd4e": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097c8fed30961900e841f5": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f1fcaf94a219006aa6d4": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc5c45efbb31900334ddb": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57338160d058e614000b5bfa": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711658e50c2381900b54ad7": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705fc3a52bb89140068976e": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572a0f073f37b31900478682": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572853e8ff5b5019007da189": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726431aec44d21400f3dd17": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726487b5951b619008f6ee0": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705eb3375f01819005e7766": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1ddfce3433e14004231d6": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "5705ec1675f01819005e776e": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff56304bcaa1900d76f31": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570614ff52bb89140068988e": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728223cff5b5019007d9dc4": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5725bad5271a42140099d0c0": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57273a465951b619008f8703": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572634a789a1e219009ac56c": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730069004bcaa1900d7702d": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f39a6aef05140015514d": {
+   "title": "Immune_system",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5705e99452bb89140068968a": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de179dcffd8e1900b4b5dc": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571156152419e3140095559b": {
+   "title": "Steam_engine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e1c2eee3433e1400423134": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571c4132dd7acb1400e4c0b3": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572fe1d404bcaa1900d76e3a": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57273f27dd62a815002e9a0b": {
+   "title": "Construction",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5732b6b5328d981900602024": {
+   "title": "Warsaw",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "571c9074dd7acb1400e4c101": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57377ec7c3c5551400e51f09": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265f605951b619008f70df": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264d9edd62a815002e80ff": {
+   "title": "1973_oil_crisis",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5733638fd058e614000b59ea": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57338160d058e614000b5bfd": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572998673f37b319004784d8": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572982e66aef051400154f94": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de3f784396321400ee26fa": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5725b33f6a3fe71400b8952f": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57337ddc4776f41900660bbd": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733a2a9d058e614000b5f2b": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57060a1175f01819005e78d5": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733eb34d058e614000b65cf": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728f2e26aef051400154897": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274046dd62a815002e9a13": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de17f9cffd8e1900b4b5e0": {
+   "title": "Normans",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57266193dd62a815002e832b": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571163172419e314009555ea": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733ffa7d058e614000b674f": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571144d1a58dae1900cd6d71": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572853e8ff5b5019007da188": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d4c8d058e614000b6353": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de17f9cffd8e1900b4b5e2": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57336755d058e614000b5a3d": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300888b2c2fd1400568778": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264a0ef1498d1400e8db40": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a53d410f8ca1400304fe7": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572686ac5951b619008f75ab": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267947f1498d1400e8e0ec": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572812e74b864d19001643d1": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300ec0947a6a140053d008": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733fd66d058e614000b6735": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cb27fdd7acb1400e4c133": {
+   "title": "Oxygen",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "5711628a2419e314009555df": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728dddc2ca10214002da9d4": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "5728fd206aef05140015494c": {
+   "title": "Immune_system",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "573750f51c45671900574467": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265d86f1498d1400e8dd50": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f76d1b2c2fd1400568153": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571cbe35dd7acb1400e4c140": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705e63175f01819005e7722": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728683b3acd2414000df9b2": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725b5a689a1e219009abd2a": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572659535951b619008f7042": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733eb34d058e614000b65cc": {
+   "title": "French_and_Indian_War",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57377c98c3c5551400e51eff": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281d494b864d19001644bf": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57284456ff5b5019007da05f": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5711541350c2381900b54a70": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570967c4ed30961900e840bc": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d2f5bfed7b91900d45cd1": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286bf84b864d19001649d6": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573382d24776f41900660c3a": {
+   "title": "Warsaw",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571cd703dd7acb1400e4c184": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5728fc9e1d04691400778f14": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5733fd66d058e614000b6737": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f9953f37b31900478620": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274f67708984140094dbf5": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728f6446aef0514001548e7": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573003dd947a6a140053cf46": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264b1ddd62a815002e80a4": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097c8fed30961900e841f6": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5734025d4776f419006616c5": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ccd9b5efbb31900334df9": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570614ff52bb89140068988b": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572758e0f1498d1400e8f6b1": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573776eec3c5551400e51ee9": {
+   "title": "Force",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571136b8a58dae1900cd6d22": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d32e4fed7b91900d45d03": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d418dfed7b91900d45dbd": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57060eaf75f01819005e7914": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572970c11d04691400779467": {
+   "title": "Prime_number",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5727526cdd62a815002e9b0f": {
+   "title": "Construction",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56dddf4066d3e219004dad60": {
+   "title": "Normans",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "57264efddd62a815002e8135": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705fb7f52bb891400689750": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1a564cd28a01900c67a48": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572686fc708984140094c8e6": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572900f73f37b31900477f6d": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e3c33acd2414000e0133": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "56e1c720e3433e140042316c": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706094b52bb8914006897e1": {
+   "title": "Southern_California",
+   "keyword": 3,
+   "hybrid": 0
+  },
+  "5728284e3acd2414000df5d1": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57274ca8dd62a815002e9aa6": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e8212ca10214002daa6d": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300a25a23a5019007fcc9a": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ebcb3acd2414000e01db": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733647e4776f419006609af": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573009a004bcaa1900d77050": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a52cb4faf5e1900b8a96a": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57339a554776f41900660e76": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c0f6cd28a01900c67b2e": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0a686aef0514001551ef": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572671a5f1498d1400e8dfe4": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de0ffd4396321400ee258f": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b8f3e3433e14004230e9": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733e8ae4776f419006614a6": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572970c11d04691400779466": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573792ee1c456719005744ba": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725d34089a1e219009abf52": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d63c4b864d1900164f1a": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706143575f01819005e7954": {
+   "title": "Southern_California",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "5729f5a03f37b31900478609": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571126dfa58dae1900cd6cb3": {
+   "title": "Steam_engine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5728f7774b864d1900165130": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573028fa04bcaa1900d77288": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571154c72419e3140095558b": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57060cc352bb89140068980e": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5533a23a5019007fc55c": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5733314e4776f4190066076b": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733e771d058e614000b6545": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274e0d708984140094dbe5": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f39a6aef05140015514f": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573020f7b2c2fd14005688f8": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705eb3375f01819005e7764": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ffb02b2c2fd14005686ba": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733140a4776f419006606e4": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264d9edd62a815002e80fe": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114aceb654c5140001fc49": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572755b7708984140094dc4f": {
+   "title": "Construction",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5730040f947a6a140053cf4c": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57379ed81c456719005744d8": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729fc3d1d0469140077969d": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ed94ff5b5019007da97d": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57298ef11d04691400779530": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f55e8a23a5019007fc56b": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57300e2604bcaa1900d770b8": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57338007d058e614000b5bdc": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ce7f25efbb31900334e3e": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5729f06f1d04691400779673": {
+   "title": "Immune_system",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "57265a58dd62a815002e8271": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728667eff5b5019007da1fc": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cdcb85efbb31900334e0c": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57096f37200fba1400367fe5": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114e8d50c2381900b54a5c": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728683b3acd2414000df9b1": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 0
+  },
+  "56e17644e3433e1400422f43": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57265e97708984140094c3c6": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572754dd708984140094dc3f": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a03086aef0514001551a4": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a4ead10f8ca1400304fe0": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711488ab654c5140001fc3e": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733dd4f4776f419006613ab": {
+   "title": "French_and_Indian_War",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57271f125951b619008f8635": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726487b5951b619008f6edd": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274e145951b619008f87ea": {
+   "title": "Private_school",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572758e0f1498d1400e8f6af": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572827fc3acd2414000df5bb": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "570d4329fed7b91900d45dd8": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd3b55efbb31900334e04": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572870b2ff5b5019007da223": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5728dafe3acd2414000e0060": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572807802ca10214002d9bfa": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "573003dd947a6a140053cf44": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "5726449f1125e71900ae192b": {
+   "title": "Ctenophora",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "571cda1bdd7acb1400e4c196": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ce7f25efbb31900334e42": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300580b2c2fd140056874e": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573383d0d058e614000b5c39": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263cfcec44d21400f3dc8e": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267ebfdd62a815002e8730": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b355e3433e14004230b1": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "572824f13acd2414000df591": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274beff1498d1400e8f5e6": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572820512ca10214002d9e72": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267b3c5951b619008f7425": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d13e4776f419006612c6": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57113be3a58dae1900cd6d29": {
+   "title": "Steam_engine",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5728dc2d3acd2414000e007f": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332e48d058e614000b5766": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c9bfe3433e1400423193": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572826634b864d19001645c1": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57113c6da58dae1900cd6d36": {
+   "title": "Steam_engine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57115f652419e314009555bd": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d7c54b864d1900164f50": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "5733fb7bd058e614000b6701": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57283c464b864d19001647c9": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57283db6ff5b5019007d9fbc": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730042804bcaa1900d77013": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573314e3d058e614000b56f2": {
+   "title": "Warsaw",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57268da7f1498d1400e8e3a0": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097b50200fba140036804e": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cdcb85efbb31900334e10": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57060a6e52bb8914006897f8": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "5733f8dc4776f419006615f9": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726887e708984140094c91a": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d2c20fed7b91900d45ca7": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57094a79efce8f15003a7dc6": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711669550c2381900b54ae3": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f9953f37b31900478621": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e200e4cd28a01900c67c18": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57280e1aff5b5019007d9bec": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573004bf947a6a140053cf5a": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729a26d6aef05140015505b": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe9b3947a6a140053cde3": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572822233acd2414000df555": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 0
+  },
+  "572a07fc6aef0514001551dc": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727cd7dff5b5019007d9591": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57263ea0271a42140099d7c6": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff83ab2c2fd1400568683": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733140a4776f419006606e0": {
+   "title": "Warsaw",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57286d7d4b864d19001649e1": {
+   "title": "University_of_Chicago",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "5733a560d058e614000b5f7a": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299d1c1d04691400779583": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57379a4b1c456719005744d0": {
+   "title": "Force",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "570d4c3bfed7b91900d45e33": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f64ccb2c2fd14005680b8": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b169cd28a01900c67a75": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d2c20fed7b91900d45ca9": {
+   "title": "Victoria_(Australia)",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "5728f9882ca10214002dab5c": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57285213ff5b5019007da183": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705fb7f52bb891400689754": {
+   "title": "Southern_California",
+   "keyword": 3,
+   "hybrid": 0
+  },
+  "57274d9bf1498d1400e8f5f6": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572671a5f1498d1400e8dfe6": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff673b2c2fd140056866a": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5703a23a5019007fc575": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729081d3f37b31900477fab": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711475ca58dae1900cd6d8b": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281ab63acd2414000df495": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300911947a6a140053cfb8": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e5f43acd2414000e0172": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c8eb9dd7acb1400e4c0f6": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f1fcaf94a219006aa6d3": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299a6f6aef051400155016": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728dafe3acd2414000e005d": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114aceb654c5140001fc47": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f57c704bcaa1900d76870": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263eaa38643c19005ad374": {
+   "title": "Ctenophora",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "56de52614396321400ee27fe": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572757bef1498d1400e8f690": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706155352bb891400689896": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572758e0f1498d1400e8f6b0": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c4132dd7acb1400e4c0b0": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5725b5a689a1e219009abd28": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705fc3a52bb89140068976d": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571156152419e3140095559e": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705f36452bb89140068971c": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a096e6aef0514001551e6": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572970c11d04691400779463": {
+   "title": "Prime_number",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5730035e04bcaa1900d77003": {
+   "title": "Islamism",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "572746addd62a815002e9a61": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5734025d4776f419006616c4": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573735e8c3c5551400e51e73": {
+   "title": "Force",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e16182e3433e1400422e29": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730285a04bcaa1900d77270": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300911947a6a140053cfb6": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573004bf947a6a140053cf59": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573005b9947a6a140053cf6a": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733a2a9d058e614000b5f2a": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115b8b50c2381900b54a89": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de0f6a4396321400ee257f": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572648d1708984140094c15d": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a4d1a4faf5e1900b8a95b": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 3
+  },
+  "57332f81d058e614000b577a": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726400589a1e219009ac5f2": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733faaf4776f4190066162f": {
+   "title": "French_and_Indian_War",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5705f7c875f01819005e77e0": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572673f5708984140094c69d": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c4fce3433e1400423152": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57373d0cc3c5551400e51e89": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332b66d058e614000b5759": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572908c13f37b31900477fbf": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286010ff5b5019007da1cc": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57284142ff5b5019007da00c": {
+   "title": "University_of_Chicago",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5728e715ff5b5019007da918": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57373f80c3c5551400e51e90": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300a25a23a5019007fcc98": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57284d484b864d1900164901": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "56e1efa0e3433e140042321a": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1febfe3433e140042323a": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725bcb6271a42140099d0ed": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57376828c3c5551400e51eba": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572726c9708984140094da7d": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572f57c704bcaa1900d7686f": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a52cb4faf5e1900b8a969": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572629c6271a42140099d6a6": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302bd0b2c2fd14005689df": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57335ddbd058e614000b5933": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728fc2eaf94a219006a9ec9": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57096c95200fba1400367fbc": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5875947a6a140053c89e": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1f10ee3433e1400423224": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5733cff84776f419006612b4": {
+   "title": "French_and_Indian_War",
+   "keyword": 2,
+   "hybrid": 0
+  },
+  "57263fd138643c19005ad37b": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c7e2cd28a01900c67b76": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573361404776f4190066093e": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727526cdd62a815002e9b10": {
+   "title": "Construction",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57335c20d058e614000b58fc": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728df634b864d1900164fe2": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56ddde6b9a695914005b962c": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274d9bf1498d1400e8f5f8": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1ded7cd28a01900c67bd6": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728501aff5b5019007da169": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572629c6271a42140099d6a5": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733a1854776f41900660f0e": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725bad5271a42140099d0bd": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57275409708984140094dc35": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff12e04bcaa1900d76f03": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57376828c3c5551400e51ebb": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705f13d52bb8914006896f0": {
+   "title": "Southern_California",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57092322efce8f15003a7db0": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e202e9e3433e1400423240": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726462b708984140094c118": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726446a89cfff1900a8404e": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572726c9708984140094da7b": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f6c85947a6a140053c943": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f5a03f37b31900478608": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300a25a23a5019007fcc97": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733cff84776f419006612b5": {
+   "title": "French_and_Indian_War",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57264b1ddd62a815002e80a0": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571a4ead10f8ca1400304fdd": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115b8b50c2381900b54a8b": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572756265951b619008f886e": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265746dd62a815002e821c": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "5733f410d058e614000b6666": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d47b8b3d812140066d62e": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572759665951b619008f8884": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5705f13d52bb8914006896f4": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e1aba0e3433e1400423095": {
+   "title": "Computational_complexity_theory",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "5711619950c2381900b54ab1": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57268c01dd62a815002e8912": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572855973acd2414000df927": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728659f4b864d190016498a": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572750e8dd62a815002e9af0": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299ec43f37b31900478510": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097051ed30961900e84136": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57092322efce8f15003a7db3": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff932a23a5019007fcbd8": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264e66dd62a815002e811a": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728fc9e1d04691400778f12": {
+   "title": "Civil_disobedience",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "572a0b0b6aef0514001551f7": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726449f1125e71900ae192a": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5729efab3f37b319004785d2": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572683f95951b619008f7526": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711607f2419e314009555cd": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de179dcffd8e1900b4b5db": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 3
+  },
+  "572fe288a23a5019007fcad9": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57094b4f9928a814004714f8": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264cac708984140094c1b4": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705eccb52bb8914006896b9": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728dafe3acd2414000e005f": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 0
+  },
+  "56e202e9e3433e1400423241": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57281bb84b864d190016449b": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "570d35b7b3d812140066d54d": {
+   "title": "Victoria_(Australia)",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57286951ff5b5019007da20e": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd3b55efbb31900334e06": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726431d271a42140099d7f8": {
+   "title": "Ctenophora",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5728d9403acd2414000e001f": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "57094d489928a8140047150d": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0bf96aef051400155205": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573368044776f41900660a2b": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57269016708984140094ca41": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573786b51c4567190057448f": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728eef92ca10214002daab1": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570610b275f01819005e792c": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e190bce3433e1400422fca": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "572980f9af94a219006aa4d5": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726249538643c19005ad07f": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e5224b864d1900165035": {
+   "title": "Civil_disobedience",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "5733db8dd058e614000b6428": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 3
+  },
+  "57281940ff5b5019007d9d44": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572659ea5951b619008f7054": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fec30947a6a140053cdf4": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281edd3acd2414000df4ee": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e20a3ae3433e140042324b": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5875947a6a140053c89c": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711651050c2381900b54acd": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c9bfe3433e1400423196": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705e99452bb89140068968b": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cebc05efbb31900334e4a": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274e0d708984140094dbe7": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332b66d058e614000b575c": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705edcd52bb8914006896ce": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726472bdd62a815002e8045": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572754fff1498d1400e8f663": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299c2c6aef051400155023": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728667eff5b5019007da1fd": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff56304bcaa1900d76f2d": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572632ceec44d21400f3dc30": {
+   "title": "Packet_switching",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572f609ca23a5019007fc5af": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57268c01dd62a815002e8914": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571166352419e314009555f5": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe60fb2c2fd140056858d": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57274beff1498d1400e8f5e4": {
+   "title": "Private_school",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57261f9f271a42140099d4ac": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c8198dd7acb1400e4c0d2": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "57302a3aa23a5019007fced1": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d4030fed7b91900d45d9f": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300c67947a6a140053cff1": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "571ccc00dd7acb1400e4c15a": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263dcd89a1e219009ac5a3": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300888b2c2fd1400568776": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc3dedd7acb1400e4c14a": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265aaf5951b619008f706e": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c3a685efbb31900334db6": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5737958b1c456719005744c4": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264efddd62a815002e8138": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d29c2b3d812140066d4bf": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572756265951b619008f886f": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d30fdfed7b91900d45ce6": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727478cf1498d1400e8f59e": {
+   "title": "Private_school",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "571135b8a58dae1900cd6d12": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705e33f52bb89140068964f": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c7d55dd7acb1400e4c0c7": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f6c85947a6a140053c941": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ccc00dd7acb1400e4c15b": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573406d1d058e614000b6801": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573792ee1c456719005744bb": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711623e50c2381900b54abd": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332e48d058e614000b5765": {
+   "title": "Warsaw",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "572648e8dd62a815002e8077": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5728eef92ca10214002daab3": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572fe41e04bcaa1900d76e4f": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281edd3acd2414000df4ef": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff626947a6a140053ce92": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57296f293f37b319004783a3": {
+   "title": "Prime_number",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572ffc99947a6a140053cef8": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff5fcb2c2fd1400568658": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711669550c2381900b54ae0": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe92204bcaa1900d76e99": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57284618ff5b5019007da0a8": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572978f91d046914007794d3": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572863363acd2414000df985": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733e771d058e614000b6546": {
+   "title": "French_and_Indian_War",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571ccc00dd7acb1400e4c15d": {
+   "title": "Oxygen",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "572970c11d04691400779464": {
+   "title": "Prime_number",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "570d529fb3d812140066d6be": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729fc3d1d0469140077969e": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299d1c1d04691400779582": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d50a5fed7b91900d45e7d": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572feddda23a5019007fcb5b": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730035e04bcaa1900d77001": {
+   "title": "Islamism",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "570607f575f01819005e78b8": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728683b3acd2414000df9b3": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572745c6708984140094db9a": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a135daf94a219006aa7a0": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286bf84b864d19001649d3": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0b0b6aef0514001551f6": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1b00ce3433e140042309e": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1ee4de3433e1400423214": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571cc6f85efbb31900334de4": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5705eee952bb8914006896df": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5729081d3f37b31900477faf": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57340a094776f4190066177e": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728eff82ca10214002daadd": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737aafd1c456719005744fc": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f4b41d0469140077968d": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730040f947a6a140053cf4e": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56dde27d9a695914005b9652": {
+   "title": "Normans",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57286ab72ca10214002da321": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570961aa200fba1400367f17": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571153422419e3140095557d": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d4c03acd2414000dffa2": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5733647e4776f419006609b2": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57303048947a6a140053d254": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57280fd3ff5b5019007d9c27": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274beff1498d1400e8f5e5": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c8198dd7acb1400e4c0ce": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57060cc352bb89140068980f": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265f605951b619008f70db": {
+   "title": "Geology",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "57302efe04bcaa1900d772f9": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115b8b50c2381900b54a8c": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725c337271a42140099d163": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572673f5708984140094c69c": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300bf504bcaa1900d77087": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5726472bdd62a815002e8046": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a07fc6aef0514001551df": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706139252bb891400689864": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571136b8a58dae1900cd6d24": {
+   "title": "Steam_engine",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5733834ed058e614000b5c26": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57282358ff5b5019007d9ddf": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c7d55dd7acb1400e4c0c6": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733f309d058e614000b664a": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ffd9e04bcaa1900d76fcb": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097d63ed30961900e841ff": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332562d058e614000b5730": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de3efccffd8e1900b4b6fe": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711541350c2381900b54a71": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e3c33acd2414000e0131": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "5728fc2eaf94a219006a9ec7": {
+   "title": "Immune_system",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572856beff5b5019007da191": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57379a4b1c456719005744ce": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728151b4b864d1900164429": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff935b2c2fd140056869b": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572a058aaf94a219006aa754": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573312fcd058e614000b56e7": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286d7d4b864d19001649e3": {
+   "title": "University_of_Chicago",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e1ce08e3433e14004231a5": {
+   "title": "Computational_complexity_theory",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "56de15104396321400ee25b7": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728f6446aef0514001548e6": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57113be3a58dae1900cd6d28": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706149552bb891400689881": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "572ff5fcb2c2fd140056865a": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267640f1498d1400e8e076": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1efa0e3433e140042321b": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f609ca23a5019007fc5b3": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57281940ff5b5019007d9d47": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "5709686c200fba1400367f78": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725c57a89a1e219009abe5f": {
+   "title": "Ctenophora",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572ff86004bcaa1900d76f66": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274d1cdd62a815002e9ab0": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727565ef1498d1400e8f676": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57096c95200fba1400367fbf": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267ebfdd62a815002e872c": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57338255d058e614000b5c10": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f60f4947a6a140053c8ed": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299c2c6aef051400155021": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115c7450c2381900b54a9e": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c91c8dd7acb1400e4c10b": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572686ac5951b619008f75a9": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572863363acd2414000df988": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1ec83cd28a01900c67c0e": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573362b94776f41900660975": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c879bdd7acb1400e4c0ed": {
+   "title": "Oxygen",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "56e1c2eee3433e1400423138": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "570960cf200fba1400367f05": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ec6a4b864d19001650ad": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "571cd703dd7acb1400e4c186": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ce5055efbb31900334e2d": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd3b55efbb31900334e03": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57268f05dd62a815002e8992": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705f36452bb89140068971a": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572818f54b864d1900164470": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300761947a6a140053cf9b": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff5fcb2c2fd1400568659": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570963a5200fba1400367f35": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e181d9e3433e1400422fa0": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cb27fdd7acb1400e4c136": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573362b94776f41900660976": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573749741c45671900574461": {
+   "title": "Force",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "5705ec1675f01819005e776f": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57096c95200fba1400367fbe": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737a7351c456719005744f3": {
+   "title": "Force",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57280e1aff5b5019007d9bee": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57283f014b864d19001647ea": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572996c73f37b319004784b3": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57271f125951b619008f8636": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573361404776f4190066093d": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5875947a6a140053c89b": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e17e6ee3433e1400422f80": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ffee1947a6a140053cf16": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572855973acd2414000df929": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f59b4a23a5019007fc588": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5705fc3a52bb89140068976a": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57263b1638643c19005ad333": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733a45d4776f41900660f27": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d4c8d058e614000b6354": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302cd004bcaa1900d772d7": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c3c47dd7acb1400e4c0a0": {
+   "title": "Oxygen",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5727526cdd62a815002e9b0e": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1fc57e3433e140042322c": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f6ec7a23a5019007fc621": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc5c45efbb31900334dda": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573009a004bcaa1900d77051": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572759dbdd62a815002e9b97": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726356938643c19005ad2ff": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57332a734776f41900660726": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572683f95951b619008f7529": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d13e4776f419006612c8": {
+   "title": "French_and_Indian_War",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "572f567cb2c2fd1400568043": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ebcb3acd2414000e01da": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5728d9403acd2414000e001e": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "572759dbdd62a815002e9b94": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a019f3f37b31900478645": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd5b1dd7acb1400e4c17a": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733dc95d058e614000b644c": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300bf504bcaa1900d7708a": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a14af3f37b319004786c1": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0a686aef0514001551ed": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299d1c1d04691400779585": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5725b92e38643c19005acbd5": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733eb34d058e614000b65ce": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57373a9fc3c5551400e51e7d": {
+   "title": "Force",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5727c94bff5b5019007d954d": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573403394776f419006616dd": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c4fce3433e140042314e": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "5733ea04d058e614000b6598": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572867543acd2414000df9a5": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265d86f1498d1400e8dd53": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572647e2dd62a815002e805d": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d4e6cb3d812140066d66e": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572991943f37b319004784a3": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570967c4ed30961900e840ba": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57096e1ced30961900e84104": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728ed94ff5b5019007da97f": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727500f708984140094dc01": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e17e6ee3433e1400422f81": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5733e5a14776f4190066145d": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1cbe2cd28a01900c67baf": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571142b3a58dae1900cd6d5a": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57378e311c456719005744b1": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57280f974b864d1900164370": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1febfe3433e1400423237": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737432bc3c5551400e51e9b": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572746addd62a815002e9a5f": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733266d4776f41900660713": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705fec152bb89140068977d": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727482bf1498d1400e8f5a5": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff07304bcaa1900d76ef9": {
+   "title": "Rhine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571154c72419e31400955588": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de4b074396321400ee2794": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572683075951b619008f7515": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572757bef1498d1400e8f693": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d7c54b864d1900164f4f": {
+   "title": "Civil_disobedience",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57281c594b864d19001644a6": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57265aaf5951b619008f706f": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57114667a58dae1900cd6d80": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571163172419e314009555eb": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733f7b9d058e614000b66a9": {
+   "title": "French_and_Indian_War",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "57283c464b864d19001647c8": {
+   "title": "University_of_Chicago",
+   "keyword": 3,
+   "hybrid": 3
+  },
+  "572807802ca10214002d9bfc": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 1
+  },
+  "57332562d058e614000b5734": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c3a685efbb31900334db5": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e17a7ccd28a01900c679a2": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d68ed058e614000b637f": {
+   "title": "French_and_Indian_War",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5727502f708984140094dc07": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711607f2419e314009555d1": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733a32bd058e614000b5f33": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57267d52708984140094c7da": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5730285a04bcaa1900d7726d": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573004bf947a6a140053cf57": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572978f91d046914007794d4": {
+   "title": "Prime_number",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572ffc0f947a6a140053cef0": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572683075951b619008f7516": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d44abb3d812140066d5fd": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728eb1a3acd2414000e01c8": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 2
+  },
+  "5730126ba23a5019007fcd0a": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57379a4b1c456719005744cf": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711607f2419e314009555ce": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cc5c45efbb31900334ddd": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a058aaf94a219006aa751": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300c67947a6a140053cff2": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5733fd66d058e614000b6736": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115f0a50c2381900b54aa8": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e16182e3433e1400422e2a": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705e3f252bb89140068966c": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57376a1bc3c5551400e51ec5": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572812e74b864d19001643ce": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264d9edd62a815002e8101": {
+   "title": "1973_oil_crisis",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a0ce11d046914007796fd": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 0
+  },
+  "56de148dcffd8e1900b4b5bc": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572686fc708984140094c8e7": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570960cf200fba1400367f04": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300580b2c2fd1400568751": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c3e1e3433e1400423148": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "570610b275f01819005e792b": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728e5224b864d1900165036": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57377aac1c45671900574479": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57281edd3acd2414000df4ec": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "571166352419e314009555f3": {
+   "title": "Steam_engine",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572745c6708984140094db99": {
+   "title": "Construction",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57264e66dd62a815002e811b": {
+   "title": "Ctenophora",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711658e50c2381900b54ad9": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57379829c3c5551400e51f41": {
+   "title": "Force",
+   "keyword": 3,
+   "hybrid": 2
+  },
+  "5728eff82ca10214002daadc": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "57097141200fba1400367ffc": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1efa0e3433e140042321d": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "572667e2f1498d1400e8de94": {
+   "title": "Geology",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "572632ceec44d21400f3dc31": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57297a276aef051400154f8a": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711623e50c2381900b54aba": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728eb1a3acd2414000e01c6": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274046dd62a815002e9a15": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1febfe3433e1400423239": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f8516aef05140015516e": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff4ca04bcaa1900d76f26": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572815d9ff5b5019007d9cbf": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de3f784396321400ee26fb": {
+   "title": "Normans",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "571166352419e314009555f4": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de4c324396321400ee27ac": {
+   "title": "Normans",
+   "keyword": 3,
+   "hybrid": 1
+  },
+  "57060a6e52bb8914006897fa": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571a4d1a4faf5e1900b8a958": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572870b2ff5b5019007da222": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cde695efbb31900334e1a": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d4c3bfed7b91900d45e31": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57274d9bf1498d1400e8f5fa": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729efab3f37b319004785cf": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728284e3acd2414000df5cf": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572fe393947a6a140053cdba": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "56e1a38de3433e140042305d": {
+   "title": "Computational_complexity_theory",
+   "keyword": 2,
+   "hybrid": 3
+  },
+  "571cc6f85efbb31900334de7": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729a3716aef05140015506d": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728fc9e1d04691400778f13": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "573383d0d058e614000b5c38": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57377ec7c3c5551400e51f08": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573403394776f419006616de": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57096f37200fba1400367fe7": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571cd5b1dd7acb1400e4c17b": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573399b54776f41900660e66": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f60f4947a6a140053c8ee": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572657d9dd62a815002e8234": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572810ec2ca10214002d9d07": {
+   "title": "Jacksonville,_Florida",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d4a6bfed7b91900d45e16": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "5733834ed058e614000b5c27": {
+   "title": "Warsaw",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571c96095efbb31900334dbc": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1c7e2cd28a01900c67b75": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729ffda1d046914007796b1": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ff760b2c2fd140056867a": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57300f8504bcaa1900d770d2": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57115f0a50c2381900b54aa7": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56de10b44396321400ee2595": {
+   "title": "Normans",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572f5875947a6a140053c89a": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57299021af94a219006aa50c": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572681c1dd62a815002e8798": {
+   "title": "Ctenophora",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "571c879bdd7acb1400e4c0ef": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5706074552bb8914006897d4": {
+   "title": "Southern_California",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "572fe393947a6a140053cdbd": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "56e1c9bfe3433e1400423192": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "5727478cf1498d1400e8f59c": {
+   "title": "Private_school",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57274eca5951b619008f8801": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1ee4de3433e1400423210": {
+   "title": "Computational_complexity_theory",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "570d26efb3d812140066d493": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729f69caf94a219006aa6fa": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572683f95951b619008f7528": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5726385e271a42140099d79a": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57266c015951b619008f723a": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573796edc3c5551400e51f34": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572807802ca10214002d9bf8": {
+   "title": "Civil_disobedience",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5711607f2419e314009555d0": {
+   "title": "Steam_engine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573786b51c45671900574490": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57097c8fed30961900e841f3": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570963a5200fba1400367f34": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 2,
+   "hybrid": 2
+  },
+  "57274ca8dd62a815002e9aa4": {
+   "title": "Private_school",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572989846aef051400154fc2": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "571ce3745efbb31900334e20": {
+   "title": "Oxygen",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573027d6a23a5019007fce9f": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57264586f1498d1400e8dac7": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572669a9dd62a815002e8417": {
+   "title": "Geology",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572ffc99947a6a140053cef9": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5737432bc3c5551400e51e9a": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e20a27cd28a01900c67c24": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "573010fab2c2fd14005687d8": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5729a3716aef05140015506c": {
+   "title": "Prime_number",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5705ffde52bb891400689787": {
+   "title": "Southern_California",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572fe4a304bcaa1900d76e58": {
+   "title": "Rhine",
+   "keyword": 0,
+   "hybrid": 0
+  },
+  "57263fd138643c19005ad37e": {
+   "title": "Packet_switching",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286951ff5b5019007da210": {
+   "title": "University_of_Chicago",
+   "keyword": 2,
+   "hybrid": 1
+  },
+  "56e17a7ccd28a01900c679a1": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57302efe04bcaa1900d772f6": {
+   "title": "Islamism",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5727502f708984140094dc09": {
+   "title": "Construction",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1aba0e3433e1400423094": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "570d529fb3d812140066d6bf": {
+   "title": "Victoria_(Australia)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57094ca7efce8f15003a7dd8": {
+   "title": "Sky_(United_Kingdom)",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5728d7c54b864d1900164f4c": {
+   "title": "Civil_disobedience",
+   "keyword": 0,
+   "hybrid": 3
+  },
+  "57376a1bc3c5551400e51ec3": {
+   "title": "Force",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "56e1aff7cd28a01900c67a6b": {
+   "title": "Computational_complexity_theory",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "5733d13e4776f419006612c7": {
+   "title": "French_and_Indian_War",
+   "keyword": 1,
+   "hybrid": 2
+  },
+  "572ff430a23a5019007fcbaa": {
+   "title": "Rhine",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "57286bf84b864d19001649d5": {
+   "title": "University_of_Chicago",
+   "keyword": 1,
+   "hybrid": 1
+  },
+  "572a06af3f37b31900478667": {
+   "title": "Immune_system",
+   "keyword": 1,
+   "hybrid": 1
+  }
+ }
+}
