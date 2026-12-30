@@ -32,12 +32,15 @@ def extract(name, raw):
     return chunks
 
 
-def search(q, chunks, k=3, threshold=0, name="mini"):
+def search(q, chunks, k=3, threshold=0, name="mini", hybrid=False):
     v = TfidfVectorizer(stop_words="english", sublinear_tf=True)
     if not any(v.build_analyzer()(c["text"]) for c in chunks):
         raise ValueError("No searchable words in the documents.")
     x = v.fit_transform([c["text"] for c in chunks])
     scores = (x @ v.transform([q]).T).toarray().ravel()
+    if hybrid:
+        from retrieval import hybrid_scores
+        scores = hybrid_scores([c["text"] for c in chunks], q, scores)
     hits = []
     for i in scores.argsort(kind="stable")[::-1][:k]:
         if scores[i] <= 0:

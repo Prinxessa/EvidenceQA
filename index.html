@@ -28,6 +28,8 @@ output{font-weight:700}label{display:block;margin:6px 0}input[type=range]{vertic
 <div class=row><label>Reader　<select name=mode><option value=mini>MiniLM</option><option value=roberta>RoBERTa</option><option value=both>Require both to agree</option></select></label>
 <label>Margin threshold　<input type=range min=-20 max=20 value=6 name=t oninput="this.nextElementSibling.value=this.value"> <output>6</output></label></div>
 <small>The same cutoff applies to both readers. The retrieval study used 6. The given-passage comparison used 2. A higher score is stronger evidence, not a probability. Agreement can still be wrong.</small>
+<label><input type=checkbox name=hybrid> Experimental hybrid search</label>
+<small>Mix keyword similarity with MiniLM token embeddings. This loads MiniLM even with RoBERTa selected. Related words can introduce irrelevant passages.</small>
 <label><input type=checkbox name=conflict checked> Decline if different files offer competing answers above the cutoff</label>
 <label><input type=checkbox name=guard> Check for obvious place/date and price mismatches</label>
 <label><input type=checkbox name=verify> Check event wording for “when” and “where” questions</label>
@@ -66,9 +68,11 @@ let p=add(card,'p','')
 if(r.answer){let a=Array.from(b.text);p.append(a.slice(0,b.start).join(''));add(p,'mark',r.answer);p.append(a.slice(b.end).join(''))}
 else p.textContent=r.reason
 let details=add(card,'details','');add(details,'summary','Review retrieved passages')
+add(details,'small','Search · '+r.retrieval)
+if(r.second_reason)add(details,'small','RoBERTa · '+r.second_reason)
 if(r.second)add(details,'p','RoBERTa candidate · '+r.second.answer+' — '+r.second.text)
-for(let h of [...r.hits,...(r.second_hits||[])]){add(details,'small',h.file+' · p. '+h.page+' · Similarity '+h.similarity.toFixed(3)+' · Margin '+h.margin.toFixed(2));add(details,'p','Candidate · '+h.answer+' — '+h.text)}
-}else add(card,'p','No matching keywords. Try wording from the document.')
+for(let h of [...r.hits,...(r.second_hits||[])]){add(details,'small',h.file+' · p. '+h.page+' · Retrieval score '+h.similarity.toFixed(3)+' · Margin '+h.margin.toFixed(2));add(details,'p','Candidate · '+h.answer+' — '+h.text)}
+}else add(card,'p','No matching passage. Try wording from the document.')
 add(card,'small','The exported log contains source text and rejected candidates. Keep it private.')
 add(card,'button','Save query log').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)]));a.download='query.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 }catch(err){box.textContent=err.message}

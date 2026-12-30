@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvidenceQA · Interactive study</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ee;color:#153e36;font:17px/1.55 system-ui;margin:6vh auto;width:min(92%,960px)}
+nav{display:flex;justify-content:space-between;border-bottom:1px solid #9bb5a9;padding-bottom:18px}
+a{color:#056958}h1,h2{font:normal clamp(32px,5vw,64px)/1.1 Georgia;margin:20px 0}
+h2{font-size:28px}p{max-width:65ch}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin:32px 0}
+main a{border:1px solid #cad6cb;border-radius:18px;background:white;padding:26px;text-decoration:none;color:inherit}
+main a:hover,main a:focus-visible{border-color:#056958;background:#eef9ef}strong{color:#056958}small{letter-spacing:.1em}
+</style>
+<nav><b>EvidenceQA</b><a href="https://github.com/Prinxessa/EvidenceQA">Source code ↗</a></nav>
+<h1>When should AI say<br>“I don’t know”?</h1>
+<p>Try removing a fact from a document, then see how changing the answer threshold affects two readers. This interactive replay uses saved predictions. It runs in your browser without uploads or model downloads.</p>
+<main>
+<a href="lab.html"><small>01 / EVIDENCE LAB</small><h2>Change the document</h2><p>Ask where interviews happen. Switch from a complete passage to one that gives only the month. Which rules catch the mistake?</p><strong>Explore 36 trials →</strong></a>
+<a href="comparison.html"><small>02 / READER COMPARISON</small><h2>Adjust the threshold</h2><p>Compare MiniLM and RoBERTa on 2,000 questions. Watch how many useful answers disappear as you raise the cutoff.</p><strong>Compare readers →</strong></a>
+</main>
+<p>To ask your own questions, follow the <a href="https://github.com/Prinxessa/EvidenceQA#start-here">local setup instructions</a>. The experimental hybrid search is available in the local app.</p>
+</html>

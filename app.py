@@ -42,7 +42,9 @@ def ask():
         mode=request.form.get("mode","mini")
         if not math.isfinite(t) or abs(t)>20 or mode not in ("mini","roberta","both"):
             return "Invalid reader or threshold.",400
-        result=search(q,chunks,threshold=t,name="roberta" if mode=="roberta" else "mini")
+        hybrid = request.form.get("hybrid") == "on"
+        result=search(q,chunks,threshold=t,hybrid=hybrid,name="roberta" if mode=="roberta" else "mini")
+        result["retrieval"] = "hybrid" if hybrid else "tfidf"
         result["mode"]=mode
         result["type_check"] = request.form.get("guard") == "on"
         result["evidence_check"] = request.form.get("verify") == "on"
@@ -53,14 +55,17 @@ def ask():
             return normalize_answer(hit["answer"])
         sources = [result]
         if mode=="both" and result["best"]:
-            second=search(q,chunks,threshold=t,name="roberta")
+            second=search(q,chunks,threshold=t,hybrid=hybrid,name="roberta")
             sources.append(second)
             other=second["best"]
+            second["answer"], result["second_reason"] = evaluate(
+                q, other, t, result["type_check"], result["evidence_check"]
+            )
             result["second"]=other
             result["second_hits"]=second["hits"]
             if result["answer"] and (not second["answer"] or not key(other) or key(other)!=key(result["best"])):
                 result["answer"]=None
-                result["reason"]="The readers did not both clear the threshold with the same answer."
+                result["reason"]="Both readers must pass the selected checks and agree on the answer."
         result["conflict"]=False
         if request.form.get("conflict")=="on" and result["answer"]:
             best=result["best"]

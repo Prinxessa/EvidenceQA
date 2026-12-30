@@ -35,6 +35,9 @@ def evaluate(q, b, threshold, guard, verify):
     evidence = clause(b)
     for event, pattern in EVENTS.items():
         if re.search(pattern, question):
+            if (event == "notification" and re.search(r"\bresults?\b", question)
+                    and re.search(r"\bscores?\b.{0,45}\b(?:publish|releas|announc)\w*", evidence, re.I)):
+                break
             if not re.search(pattern, evidence, re.I):
                 return None, f"The passage containing this answer lacks a {event} cue. Check whether it describes the requested event."
             break

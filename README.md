@@ -1,8 +1,19 @@
 # EvidenceQA
 
+[![Linux and macOS tests](https://github.com/Prinxessa/EvidenceQA/actions/workflows/test.yml/badge.svg)](https://github.com/Prinxessa/EvidenceQA/actions/workflows/test.yml)
+
 **When Should AI Say “I Don’t Know”? Evaluating Abstention in Document Question Answering**
 
 Search English PDFs and text files, compare two local readers, and inspect the source of an answer or a refusal. Results report how many useful answers a stricter policy gives up.
+
+**Try the interactive replay** · [Download the project ZIP](https://github.com/Prinxessa/EvidenceQA/archive/refs/heads/main.zip), extract it and open `docs/index.html`. Switch between complete, incomplete and missing evidence, then adjust the threshold on saved predictions. No Python installation required.
+
+<details>
+<summary>Preview an answer with a highlighted source (earlier MiniLM interface)</summary>
+
+![The housing deposit answer with its supporting passage](research/demo.png)
+
+</details>
 
 ## What happens when both models have to agree?
 
@@ -30,6 +41,14 @@ python app.py
 ```
 
 Open [EvidenceQA](http://127.0.0.1:8767). Use Control+C to stop. On the development Mac, ./Start.command also supports the previous virtual environment and local models stored outside Git. The first request for each model on a new machine needs access to Hugging Face. For offline use set QA_MODEL and QA_ROBERTA to directories containing the corresponding pinned checkpoint and tokenizer files. Supply only trusted files. The local Flask server is for personal use.
+
+## Experimental search and verification
+
+Keyword search remains the default. Turn on **Experimental hybrid search** to combine TF-IDF (65%) with cosine similarity between averages of centered MiniLM token vectors (35%). Passages without shared keywords need a vector score of at least 0.32. This heuristic uses static token embeddings and can retrieve unrelated passages. It loads MiniLM even in RoBERTa mode.
+
+Try a text file containing “The doctor is in Boston.” Ask “Where is the physician?” and compare the retrieved passages. Run `python test_search.py` for two paraphrases, an unrelated query and verification checks. These are development cases. The archived numbers above do not measure the new retrieval mode.
+
+With agreement enabled, both candidates must independently pass the selected checks. The optional event rule recognizes publication of scores as a possible match for a results question. Different events can still share the same wording.
 
 ## Try three checks
 
@@ -68,6 +87,10 @@ The overview is a fixed snapshot. For a fresh benchmark run, move research/runs.
 ## Data provenance
 
 The original 520-example English sample is in research/evaluation.json. The 400 entries in research/provided.json are archived given-passage predictions for the same test IDs. The new multi-passage output is research/runs.jsonl. Do not pool the pilot with this study. For each split the benchmark builds a separate paragraph index. The scorer requires an exact answer and correct source on positives. Negative labels refer to the annotated paragraph only.
+
+## Static demo
+
+Run `python build_demo.py` after changing the replay pages. Serve only `docs/` for a static demo, for example with `python -m http.server 8080 --bind 127.0.0.1 --directory docs`. Open http://127.0.0.1:8080/. Keep the live Flask app local.
 
 ## GitHub setup
 
