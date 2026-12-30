@@ -1,0 +1,7 @@
+{
+  "system": "Darwin",
+  "machine": "arm64",
+  "peak_rss": 357990400,
+  "weights_bytes": 133466376,
+  "python": "3.13.7"
+}

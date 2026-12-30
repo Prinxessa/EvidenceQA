@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.DS_Store
+.env*
+*.safetensors
+*.log
+query*.json
+uploads/
+.ruff_cache/
+.data/
+/EvidenceQA_Report.pdf

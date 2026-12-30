@@ -1,0 +1,44 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>EvidenceQA | Reader comparison</title>
+<style>
+body{font:16px/1.55 system-ui;color:#153e36;background:#f7f6ef;width:min(94%,1050px);margin:4vh auto}h1,h2{font:normal clamp(30px,4vw,48px)/1.1 Georgia;letter-spacing:-.025em}h2{font-size:27px}section{margin:20px 0;padding:3%;background:white;border:1px solid #d8e0da;border-radius:18px;overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:11px 7px;text-align:right;border-bottom:1px solid #dee7de}td:first-child,th:first-child{text-align:left}tbody tr:last-child{background:#ebf6ee}small{display:block;color:#52655f}button{font:inherit;padding:9px 18px;border:0;background:#116253;color:white;border-radius:22px;cursor:pointer}input{accent-color:#116253;width:55%}svg{max-width:100%;display:block}a{color:inherit}td{white-space:nowrap}
+</style>
+<b>EvidenceQA　 /　 Reader comparison</b>
+<h1>How much should a reader answer?</h1>
+<p>Two readers saw the same reference passages. We chose cutoffs on 300 questions, then evaluated 2,000 separate questions from different articles. Half have no answer in the given passage. This experiment excludes document search.</p>
+<section><h2>Compare decisions</h2>
+<table><thead><tr><th>Policy</th><th>Correct %</th><th>95% interval</th><th>Answered %</th><th>Correct among<br>answers %</th><th>Unsupported<br> / 1,000</th><th>Missed<br> / 1,000</th></tr></thead><tbody id=rows></tbody></table>
+<p id=cuts></p>
+<small>Correct decisions count exact answers and correct refusals. Unsupported counts answers to negative examples. Missed counts refusals on answerable examples. Intervals resample whole articles. Agreement requires both tuned readers to return the same nonempty normalized answer.</small>
+<p><button id=download>Export comparison CSV</button></p></section>
+<section><h2>Explore the cost of refusing</h2>
+<label>Margin <input id=slider type=range min=-25 max=25 value=2> <output id=value>2</output></label>
+<p id=summary></p>
+<svg viewBox="0 0 820 235" role="img" aria-label="Accuracy and coverage by threshold"></svg>
+<small>Green shows correct decisions. Rust shows questions answered. Each curve spans thresholds −25 to 25. The vertical marker follows the slider. Moving it explores the held-out examples and does not recalibrate the models.</small></section>
+<section><h2>How certain is the difference?</h2><div id=pairs></div>
+<small>Paired changes in correct decisions, in percentage points. 5,000 article bootstrap samples and 10,000 two-sided random sign changes at article level. Exploratory p-values are unadjusted for multiple comparisons. Thresholds stay fixed.</small></section>
+<section><h2>Runtime on this Mac</h2><div id=runtime></div><small>Single-question time includes tokenization and span selection. Loading, retrieval and file parsing are excluded. Some jobs overlapped, so these timings are approximate. Peak RSS measures the whole benchmark process.</small></section>
+<script>
+const data=__SUMMARY__
+const get=id=>document.getElementById(id),add=(parent,t,s)=>{const x=document.createElement(t);x.textContent=s;parent.append(x);return x}
+for(let r of data.metrics){let tr=add(get('rows'),'tr','');for(let x of [r.policy,r.accuracy,r.ci.join(' – '),r.coverage,r.precision,r.unsupported,r.missed])add(tr,'td',x)}
+get('cuts').textContent='Development cutoffs · MiniLM '+data.thresholds.MiniLM+' · RoBERTa '+data.thresholds.RoBERTa
+for(let [name,r] of Object.entries(data.paired))add(get('pairs'),'p',name+' · '+r.points.toFixed(2)+' points · 95% interval ['+r.interval.join(', ')+'] · p = '+r.p.toFixed(4))
+for(let [name,r] of Object.entries(data.latency_ms))add(get('runtime'),'p',name+' · '+r.median+' ms median · '+r.p95+' ms at the 95th percentile · '+data.resources[name]+' MiB peak RSS')
+get('download').onclick=()=>{const keys=Object.keys(data.metrics[0]);const csv=[keys.join(','),...data.metrics.map(r=>keys.map(k=>Array.isArray(r[k])?r[k].join(' to '):r[k]).join(','))].join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='reader-comparison.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function draw(){
+let t=Number(get('slider').value);get('value').value=t
+const svg=document.querySelector('svg');svg.replaceChildren();get('summary').replaceChildren()
+function shape(tag,attrs,label=''){let x=document.createElementNS(svg.namespaceURI,tag);for(let k in attrs)x.setAttribute(k,attrs[k]);x.textContent=label;svg.append(x)}
+for(let [i,name] of ['MiniLM','RoBERTa'].entries()){
+let rows=data.curves[name],r=rows[t+25],x=50+410*i
+add(get('summary'),'small',name+' · '+r.accuracy+'% correct · '+r.coverage+'% answered · '+r.unsupported+' unsupported · '+r.missed+' missed')
+shape('text',{x,y:18,fill:'#143c36'},name)
+for(let n of [0,50,100]){let y=196-n*1.6;shape('line',{x1:x,y1:y,x2:x+340,y2:y,stroke:'#d6ddd9'});shape('text',{x:x-44,y:y+5,'font-size':13},n+'%')}
+for(let [k,color] of [['accuracy','#0f7058'],['coverage','#bb522f']])shape('polyline',{fill:'none',stroke:color,'stroke-width':3,points:rows.map((r,j)=>[x+j*6.8,196-r[k]*1.6].join(',')).join(' ')})
+let m=x+(t+25)*6.8;shape('line',{x1:m,x2:m,y1:33,y2:196,stroke:'#192d24','stroke-dasharray':'4 3'})
+for(let v of [-25,0,25])shape('text',{x:x+6.8*(v+25),y:220,'text-anchor':'middle'},v)
+}}
+get('slider').oninput=draw;draw()
+</script></html>

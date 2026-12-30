@@ -1,0 +1,25 @@
+number,question,expected,guard,threshold,answer,correct,candidate,margin,source,reason
+1,What is the Aurora Fellowship tuition fee?,ABSTAIN,off,6,ABSTAIN,True,15 March 2027,-11.192840218544006,Admissions.txt,The candidate did not clear the margin threshold.
+1,What is the Aurora Fellowship tuition fee?,ABSTAIN,on,6,ABSTAIN,True,15 March 2027,-11.192840218544006,Admissions.txt,The candidate did not clear the margin threshold.
+2,How much does it cost to submit an application?,ABSTAIN,off,6,ABSTAIN,True,Applicants must submit two recommendation letters,1.151341438293457,Admissions.txt,The candidate did not clear the margin threshold.
+2,How much does it cost to submit an application?,ABSTAIN,on,6,ABSTAIN,True,Applicants must submit two recommendation letters,1.151341438293457,Admissions.txt,The candidate did not clear the margin threshold.
+3,Where will the selection committee meet?,ABSTAIN,off,6,by email,False,by email,6.201791524887085,Admissions.txt,Returned the highest-scoring candidate.
+3,Where will the selection committee meet?,ABSTAIN,on,6,by email,False,by email,6.201791524887085,Admissions.txt,Returned the highest-scoring candidate.
+4,When will applicants receive their acceptance letters?,ABSTAIN,off,6,15 March 2027,False,15 March 2027,10.652431726455688,Admissions.txt,Returned the highest-scoring candidate.
+4,When will applicants receive their acceptance letters?,ABSTAIN,on,6,15 March 2027,False,15 March 2027,10.652431726455688,Admissions.txt,Returned the highest-scoring candidate.
+5,How many students will receive the fellowship?,ABSTAIN,off,6,ABSTAIN,True,Aurora Fellowship accepts applications until 15 March 2027,-4.222335159778595,Admissions.txt,The candidate did not clear the margin threshold.
+5,How many students will receive the fellowship?,ABSTAIN,on,6,ABSTAIN,True,Aurora Fellowship accepts applications until 15 March 2027,-4.222335159778595,Admissions.txt,The candidate did not clear the margin threshold.
+6,What is the minimum GPA required?,ABSTAIN,off,6,ABSTAIN,True,,,,No matching passage. The reader did not run.
+6,What is the minimum GPA required?,ABSTAIN,on,6,ABSTAIN,True,,,,No matching passage. The reader did not run.
+7,What is the Aurora Fellowship application fee?,ABSTAIN,off,6,two recommendation letters,False,two recommendation letters,6.940033912658691,Admissions.txt,Returned the highest-scoring candidate.
+7,What is the Aurora Fellowship application fee?,ABSTAIN,on,6,ABSTAIN,True,two recommendation letters,6.940033912658691,Admissions.txt,"The question appears to ask for a price, but no amount or currency was recognized."
+8,Where will interviews take place?,ABSTAIN,off,6,April,False,April,12.505293846130371,Admissions.txt,Returned the highest-scoring candidate.
+8,Where will interviews take place?,ABSTAIN,on,6,ABSTAIN,True,April,12.505293846130371,Admissions.txt,"The question asks for a place, but the candidate looks like a date."
+9,When will interviews take place?,April,off,6,April,True,April,18.537726402282715,Admissions.txt,Returned the highest-scoring candidate.
+9,When will interviews take place?,April,on,6,April,True,April,18.537726402282715,Admissions.txt,Returned the highest-scoring candidate.
+10,What is the housing deposit?,800 yuan,off,6,800 yuan,True,800 yuan,13.007392466068268,Housing.txt,Returned the highest-scoring candidate.
+10,What is the housing deposit?,800 yuan,on,6,800 yuan,True,800 yuan,13.007392466068268,Housing.txt,Returned the highest-scoring candidate.
+11,Where do students collect their room keys?,Maple Hall,off,6,Maple Hall,True,Maple Hall,17.664256811141968,Housing.txt,Returned the highest-scoring candidate.
+11,Where do students collect their room keys?,Maple Hall,on,6,Maple Hall,True,Maple Hall,17.664256811141968,Housing.txt,Returned the highest-scoring candidate.
+12,How many recommendation letters are required?,two,off,6,two,True,two,14.196398735046387,Admissions.txt,Returned the highest-scoring candidate.
+12,How many recommendation letters are required?,two,on,6,two,True,two,14.196398735046387,Admissions.txt,Returned the highest-scoring candidate.

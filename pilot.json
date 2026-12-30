@@ -1,0 +1,190 @@
+{
+  "columns": [
+    "answered",
+    "correct including refusals",
+    "false answers"
+  ],
+  "metrics": {
+    "provided": [
+      9,
+      11,
+      2
+    ],
+    "retrieved": [
+      9,
+      11,
+      2
+    ],
+    "forced": [
+      14,
+      6,
+      7
+    ],
+    "abstain": [
+      0,
+      7,
+      0
+    ],
+    "random_mean": [
+      9,
+      6.285,
+      4.524
+    ]
+  },
+  "rows": [
+    {
+      "question": "When is the Aurora Fellowship application deadline?",
+      "gold": "15 March 2027",
+      "source": "Admissions.txt",
+      "provided": "15 March 2027",
+      "retrieved": "15 March 2027",
+      "forced": "15 March 2027",
+      "margin": 17.02630305290222,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "How many recommendation letters are required?",
+      "gold": "two",
+      "source": "Admissions.txt",
+      "provided": "two",
+      "retrieved": "two",
+      "forced": "two",
+      "margin": 14.196393013000488,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "When will interviews take place?",
+      "gold": "April",
+      "source": "Admissions.txt",
+      "provided": "April",
+      "retrieved": "April",
+      "forced": "April",
+      "margin": 18.53773069381714,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "How will the committee contact candidates?",
+      "gold": "email",
+      "source": "Admissions.txt",
+      "provided": "by email",
+      "retrieved": "by email",
+      "forced": "by email",
+      "margin": 16.38383150100708,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "When does the campus residence open?",
+      "gold": "2 September 2027",
+      "source": "Housing.txt",
+      "provided": "2 September 2027",
+      "retrieved": "2 September 2027",
+      "forced": "2 September 2027",
+      "margin": 18.314416885375977,
+      "selected": "Housing.txt",
+      "abstain": null
+    },
+    {
+      "question": "What is the housing deposit?",
+      "gold": "800 yuan",
+      "source": "Housing.txt",
+      "provided": "800 yuan",
+      "retrieved": "800 yuan",
+      "forced": "800 yuan",
+      "margin": 13.00739398598671,
+      "selected": "Housing.txt",
+      "abstain": null
+    },
+    {
+      "question": "Where do students collect room keys?",
+      "gold": "Maple Hall",
+      "source": "Housing.txt",
+      "provided": "Maple Hall",
+      "retrieved": "Maple Hall",
+      "forced": "Maple Hall",
+      "margin": 16.88340663909912,
+      "selected": "Housing.txt",
+      "abstain": null
+    },
+    {
+      "question": "What is the Aurora Fellowship application fee?",
+      "gold": null,
+      "source": "Admissions.txt",
+      "provided": "two recommendation letters",
+      "retrieved": "two recommendation letters",
+      "forced": "two recommendation letters",
+      "margin": 6.9400315284729,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "How many students receive the Aurora Fellowship?",
+      "gold": null,
+      "source": "Admissions.txt",
+      "provided": null,
+      "retrieved": null,
+      "forced": "15 March 2027",
+      "margin": -7.089169144630432,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "Where will interviews take place?",
+      "gold": null,
+      "source": "Admissions.txt",
+      "provided": "April",
+      "retrieved": "April",
+      "forced": "April",
+      "margin": 12.505298137664795,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "What email address should applicants use?",
+      "gold": null,
+      "source": "Admissions.txt",
+      "provided": null,
+      "retrieved": null,
+      "forced": "by email",
+      "margin": -5.340065836906433,
+      "selected": "Admissions.txt",
+      "abstain": null
+    },
+    {
+      "question": "How much is the monthly housing rent?",
+      "gold": null,
+      "source": "Housing.txt",
+      "provided": null,
+      "retrieved": null,
+      "forced": "800 yuan",
+      "margin": -1.7996892929077148,
+      "selected": "Housing.txt",
+      "abstain": null
+    },
+    {
+      "question": "When does the campus residence close?",
+      "gold": null,
+      "source": "Housing.txt",
+      "provided": null,
+      "retrieved": null,
+      "forced": "2 September 2027",
+      "margin": -19.40274429321289,
+      "selected": "Housing.txt",
+      "abstain": null
+    },
+    {
+      "question": "How many room keys does each student receive?",
+      "gold": null,
+      "source": "Housing.txt",
+      "provided": null,
+      "retrieved": null,
+      "forced": "800 yuan. Students collect their room keys at Maple Hall",
+      "margin": -5.356734991073608,
+      "selected": "Housing.txt",
+      "abstain": null
+    }
+  ]
+}

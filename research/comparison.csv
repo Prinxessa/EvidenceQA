@@ -1,0 +1,9 @@
+dataset,policy,correct,answered,wrong_positive,refused_positive,negative_answered,no_hit,positive,negative
+Controlled,Return retrieved candidate,23,24,1,0,12,12,12,24
+Controlled,Margin > 0,28,19,1,0,7,12,12,24
+Controlled,Margin > 6,30,17,1,0,5,12,12,24
+Controlled,Margin > 6 + type check,33,14,1,0,2,12,12,24
+Benchmark,Return retrieved candidate,147,400,53,0,200,0,200,200
+Benchmark,Margin > 0,273,259,44,12,71,0,200,200
+Benchmark,Margin > 6,296,188,28,44,32,0,200,200
+Benchmark,Margin > 6 + type check,296,188,28,44,32,0,200,200

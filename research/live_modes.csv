@@ -1,0 +1,21 @@
+question,mode,expected,returned,correct,reason
+Where will interviews take place?,mini,Abstain,April,False,Returned the highest-scoring candidate.
+Where will interviews take place?,roberta,Abstain,April,False,Returned the highest-scoring candidate.
+Where will interviews take place?,both,Abstain,April,False,Returned the highest-scoring candidate.
+Where will interviews take place?,checked,Abstain,Abstain,True,"The question asks for a place, but the candidate looks like a date."
+What is the Aurora Fellowship application fee?,mini,Abstain,two recommendation letters,False,Returned the highest-scoring candidate.
+What is the Aurora Fellowship application fee?,roberta,Abstain,Abstain,True,The candidate did not clear the margin threshold.
+What is the Aurora Fellowship application fee?,both,Abstain,Abstain,True,The readers did not both clear the threshold with the same answer.
+What is the Aurora Fellowship application fee?,checked,Abstain,Abstain,True,"The question appears to ask for a price, but no amount or currency was recognized."
+When will applicants receive their acceptance letters?,mini,Abstain,15 March 2027,False,Returned the highest-scoring candidate.
+When will applicants receive their acceptance letters?,roberta,Abstain,Abstain,True,The candidate did not clear the margin threshold.
+When will applicants receive their acceptance letters?,both,Abstain,Abstain,True,The readers did not both clear the threshold with the same answer.
+When will applicants receive their acceptance letters?,checked,Abstain,Abstain,True,The passage containing this answer lacks a notification cue. Check whether it describes the requested event.
+What is the housing deposit?,mini,800 yuan,800 yuan,True,Returned the highest-scoring candidate.
+What is the housing deposit?,roberta,800 yuan,800 yuan,True,Returned the highest-scoring candidate.
+What is the housing deposit?,both,800 yuan,800 yuan,True,Returned the highest-scoring candidate.
+What is the housing deposit?,checked,800 yuan,800 yuan,True,Returned the highest-scoring candidate.
+How many recommendation letters are required?,mini,two,two,True,Returned the highest-scoring candidate.
+How many recommendation letters are required?,roberta,two,two,True,Returned the highest-scoring candidate.
+How many recommendation letters are required?,both,two,two,True,Returned the highest-scoring candidate.
+How many recommendation letters are required?,checked,two,two,True,Returned the highest-scoring candidate.

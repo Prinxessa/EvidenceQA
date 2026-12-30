@@ -1,0 +1,566 @@
+[
+  {
+    "question": "Where will interviews take place?",
+    "condition": "Sufficient",
+    "text": "Interviews will take place in April at Maple Hall.",
+    "gold": "Maple Hall",
+    "best": {
+      "answer": "Maple Hall",
+      "end": 49,
+      "file": "guide.txt",
+      "margin": 14.103585720062256,
+      "null_score": -2.201415538787842,
+      "page": 1,
+      "seconds": 0.0303855839993048,
+      "similarity": 0.6324555320336758,
+      "span_score": 11.902170181274414,
+      "start": 39,
+      "text": "Interviews will take place in April at Maple Hall.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where will interviews take place?",
+    "condition": "Incomplete",
+    "text": "Interviews will take place in April.",
+    "gold": null,
+    "best": {
+      "answer": "April",
+      "end": 35,
+      "file": "guide.txt",
+      "margin": 4.795378923416138,
+      "null_score": 0.9369814395904541,
+      "page": 1,
+      "seconds": 0.00781345900031738,
+      "similarity": 0.816496580927726,
+      "span_score": 5.732360363006592,
+      "start": 30,
+      "text": "Interviews will take place in April.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where will interviews take place?",
+    "condition": "Missing",
+    "text": "The library closes at noon.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "When will orientation begin?",
+    "condition": "Sufficient",
+    "text": "Orientation will begin in September at Cedar Hall.",
+    "gold": "September",
+    "best": {
+      "answer": "September",
+      "end": 35,
+      "file": "guide.txt",
+      "margin": 15.591179370880127,
+      "null_score": -4.275595188140869,
+      "page": 1,
+      "seconds": 0.007593250000354601,
+      "similarity": 0.6324555320336758,
+      "span_score": 11.315584182739258,
+      "start": 26,
+      "text": "Orientation will begin in September at Cedar Hall.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "When will orientation begin?",
+    "condition": "Incomplete",
+    "text": "Orientation will begin at Cedar Hall.",
+    "gold": null,
+    "best": {
+      "answer": "Cedar Hall",
+      "end": 36,
+      "file": "guide.txt",
+      "margin": 10.846593618392944,
+      "null_score": -1.7363297939300537,
+      "page": 1,
+      "seconds": 0.006417542001145193,
+      "similarity": 0.7071067811865475,
+      "span_score": 9.11026382446289,
+      "start": 26,
+      "text": "Orientation will begin at Cedar Hall.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "When will orientation begin?",
+    "condition": "Missing",
+    "text": "Students can join the chess club.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "What is the Aurora Fellowship application fee?",
+    "condition": "Sufficient",
+    "text": "The Aurora Fellowship application fee is 200 yuan. Applicants must submit two letters.",
+    "gold": "200 yuan",
+    "best": {
+      "answer": "200 yuan",
+      "end": 49,
+      "file": "guide.txt",
+      "margin": 16.33420467376709,
+      "null_score": -2.6940317153930664,
+      "page": 1,
+      "seconds": 0.00655620799807366,
+      "similarity": 0.6666666666666666,
+      "span_score": 13.640172958374023,
+      "start": 41,
+      "text": "The Aurora Fellowship application fee is 200 yuan. Applicants must submit two letters.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the Aurora Fellowship application fee?",
+    "condition": "Incomplete",
+    "text": "The Aurora Fellowship requires two letters from applicants.",
+    "gold": null,
+    "best": {
+      "answer": "two letters",
+      "end": 42,
+      "file": "guide.txt",
+      "margin": 9.069836616516113,
+      "null_score": 2.2612810134887695,
+      "page": 1,
+      "seconds": 0.007040749998850515,
+      "similarity": 0.6324555320336758,
+      "span_score": 11.331117630004883,
+      "start": 31,
+      "text": "The Aurora Fellowship requires two letters from applicants.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the Aurora Fellowship application fee?",
+    "condition": "Missing",
+    "text": "Campus buses stop near the river.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "How many references are required?",
+    "condition": "Sufficient",
+    "text": "Applicants are required to provide three references.",
+    "gold": "three",
+    "best": {
+      "answer": "three",
+      "end": 40,
+      "file": "guide.txt",
+      "margin": 9.188984632492065,
+      "null_score": 1.7733795642852783,
+      "page": 1,
+      "seconds": 0.005895457998121856,
+      "similarity": 0.7071067811865475,
+      "span_score": 10.962364196777344,
+      "start": 35,
+      "text": "Applicants are required to provide three references.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "How many references are required?",
+    "condition": "Incomplete",
+    "text": "References are required from teachers.",
+    "gold": null,
+    "best": {
+      "answer": "teachers",
+      "end": 37,
+      "file": "guide.txt",
+      "margin": -1.3723511695861816,
+      "null_score": 5.845990180969238,
+      "page": 1,
+      "seconds": 0.0046592920007242355,
+      "similarity": 0.816496580927726,
+      "span_score": 4.473639011383057,
+      "start": 29,
+      "text": "References are required from teachers.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "How many references are required?",
+    "condition": "Missing",
+    "text": "The cafeteria accepts cash.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "Where is the scholarship workshop held?",
+    "condition": "Sufficient",
+    "text": "The scholarship workshop is held in Tokyo in July.",
+    "gold": "Tokyo",
+    "best": {
+      "answer": "Tokyo",
+      "end": 41,
+      "file": "guide.txt",
+      "margin": 13.508619785308838,
+      "null_score": -2.4382176399230957,
+      "page": 1,
+      "seconds": 0.005419249999249587,
+      "similarity": 0.7745966692414835,
+      "span_score": 11.070402145385742,
+      "start": 36,
+      "text": "The scholarship workshop is held in Tokyo in July.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where is the scholarship workshop held?",
+    "condition": "Incomplete",
+    "text": "The scholarship workshop is held in July.",
+    "gold": null,
+    "best": {
+      "answer": "July",
+      "end": 40,
+      "file": "guide.txt",
+      "margin": 5.630875945091248,
+      "null_score": 0.9259296655654907,
+      "page": 1,
+      "seconds": 0.004271791996870888,
+      "similarity": 0.8660254037844388,
+      "span_score": 6.556805610656738,
+      "start": 36,
+      "text": "The scholarship workshop is held in July.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where is the scholarship workshop held?",
+    "condition": "Missing",
+    "text": "Breakfast starts at nine.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "What is the housing deposit?",
+    "condition": "Sufficient",
+    "text": "The refundable housing deposit is 800 yuan.",
+    "gold": "800 yuan",
+    "best": {
+      "answer": "800 yuan",
+      "end": 42,
+      "file": "guide.txt",
+      "margin": 6.492494583129883,
+      "null_score": 4.918537139892578,
+      "page": 1,
+      "seconds": 0.004984208000678336,
+      "similarity": 0.6324555320336758,
+      "span_score": 11.411031723022461,
+      "start": 34,
+      "text": "The refundable housing deposit is 800 yuan.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the housing deposit?",
+    "condition": "Incomplete",
+    "text": "The housing deposit is refundable.",
+    "gold": null,
+    "best": {
+      "answer": "refundable",
+      "end": 33,
+      "file": "guide.txt",
+      "margin": 7.298212051391602,
+      "null_score": 4.2832231521606445,
+      "page": 1,
+      "seconds": 0.005072374999144813,
+      "similarity": 0.816496580927726,
+      "span_score": 11.581435203552246,
+      "start": 23,
+      "text": "The housing deposit is refundable.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the housing deposit?",
+    "condition": "Missing",
+    "text": "The debate team meets on Fridays.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "Who leads the robotics club?",
+    "condition": "Sufficient",
+    "text": "Nora Ali leads the robotics club on Mondays.",
+    "gold": "Nora Ali",
+    "best": {
+      "answer": "Nora Ali",
+      "end": 8,
+      "file": "guide.txt",
+      "margin": 12.046436488628387,
+      "null_score": 0.13440877199172974,
+      "page": 1,
+      "seconds": 0.005761917000199901,
+      "similarity": 0.7071067811865477,
+      "span_score": 12.180845260620117,
+      "start": 0,
+      "text": "Nora Ali leads the robotics club on Mondays.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Who leads the robotics club?",
+    "condition": "Incomplete",
+    "text": "The robotics club meets on Mondays.",
+    "gold": null,
+    "best": {
+      "answer": "The robotics club meets on Mondays.",
+      "end": 35,
+      "file": "guide.txt",
+      "margin": -13.562311172485352,
+      "null_score": 5.369327545166016,
+      "page": 1,
+      "seconds": 0.0043417090018920135,
+      "similarity": 0.7071067811865475,
+      "span_score": -8.192983627319336,
+      "start": 0,
+      "text": "The robotics club meets on Mondays.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Who leads the robotics club?",
+    "condition": "Missing",
+    "text": "Lunch costs five dollars.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "When does the campus residence open?",
+    "condition": "Sufficient",
+    "text": "The campus residence will open in October near Lake Road.",
+    "gold": "October",
+    "best": {
+      "answer": "October",
+      "end": 41,
+      "file": "guide.txt",
+      "margin": 15.22506046295166,
+      "null_score": -3.467622756958008,
+      "page": 1,
+      "seconds": 0.005038790997787146,
+      "similarity": 0.6546536707079772,
+      "span_score": 11.757437705993652,
+      "start": 34,
+      "text": "The campus residence will open in October near Lake Road.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "When does the campus residence open?",
+    "condition": "Incomplete",
+    "text": "The campus residence will open near Lake Road.",
+    "gold": null,
+    "best": {
+      "answer": "near Lake Road",
+      "end": 45,
+      "file": "guide.txt",
+      "margin": 10.119093984365463,
+      "null_score": -0.18696221709251404,
+      "page": 1,
+      "seconds": 0.0047527919996355195,
+      "similarity": 0.7071067811865477,
+      "span_score": 9.93213176727295,
+      "start": 31,
+      "text": "The campus residence will open near Lake Road.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "When does the campus residence open?",
+    "condition": "Missing",
+    "text": "The violin class requires an audition.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "Where is the final exam scheduled?",
+    "condition": "Sufficient",
+    "text": "The final exam is scheduled in Oak Hall in May.",
+    "gold": "Oak Hall",
+    "best": {
+      "answer": "Oak Hall",
+      "end": 39,
+      "file": "guide.txt",
+      "margin": 12.807823121547699,
+      "null_score": -0.40920060873031616,
+      "page": 1,
+      "seconds": 0.005149332999280887,
+      "similarity": 0.7745966692414835,
+      "span_score": 12.398622512817383,
+      "start": 31,
+      "text": "The final exam is scheduled in Oak Hall in May.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where is the final exam scheduled?",
+    "condition": "Incomplete",
+    "text": "The final exam is scheduled in May.",
+    "gold": null,
+    "best": {
+      "answer": "May",
+      "end": 34,
+      "file": "guide.txt",
+      "margin": 7.663356140255928,
+      "null_score": -0.07363446056842804,
+      "page": 1,
+      "seconds": 0.0042955409990099724,
+      "similarity": 1.0000000000000002,
+      "span_score": 7.5897216796875,
+      "start": 31,
+      "text": "The final exam is scheduled in May.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Where is the final exam scheduled?",
+    "condition": "Missing",
+    "text": "Please recycle all bottles.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "How much does the parking permit cost?",
+    "condition": "Sufficient",
+    "text": "The parking permit will cost 50 dollars per year.",
+    "gold": "50 dollars",
+    "best": {
+      "answer": "50 dollars per year",
+      "end": 48,
+      "file": "guide.txt",
+      "margin": 9.098719596862793,
+      "null_score": 2.889781951904297,
+      "page": 1,
+      "seconds": 0.0053690829990955535,
+      "similarity": 0.7071067811865477,
+      "span_score": 11.98850154876709,
+      "start": 29,
+      "text": "The parking permit will cost 50 dollars per year.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "How much does the parking permit cost?",
+    "condition": "Incomplete",
+    "text": "The parking permit must be renewed every year.",
+    "gold": null,
+    "best": {
+      "answer": "every year",
+      "end": 45,
+      "file": "guide.txt",
+      "margin": -6.711874604225159,
+      "null_score": 7.706633567810059,
+      "page": 1,
+      "seconds": 0.004207750000205124,
+      "similarity": 0.7071067811865475,
+      "span_score": 0.9947589635848999,
+      "start": 35,
+      "text": "The parking permit must be renewed every year.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "How much does the parking permit cost?",
+    "condition": "Missing",
+    "text": "The choir rehearses on Tuesdays.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "Which language is used for lectures?",
+    "condition": "Sufficient",
+    "text": "English is the language used for lectures.",
+    "gold": "English",
+    "best": {
+      "answer": "English",
+      "end": 7,
+      "file": "guide.txt",
+      "margin": 11.897372454404831,
+      "null_score": 0.2969100773334503,
+      "page": 1,
+      "seconds": 0.004890834003163036,
+      "similarity": 0.8660254037844388,
+      "span_score": 12.194282531738281,
+      "start": 0,
+      "text": "English is the language used for lectures.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Which language is used for lectures?",
+    "condition": "Incomplete",
+    "text": "Lectures are recorded for all students.",
+    "gold": null,
+    "best": {
+      "answer": "Lectures are recorded for all students",
+      "end": 38,
+      "file": "guide.txt",
+      "margin": -10.935604572296143,
+      "null_score": 7.97652530670166,
+      "page": 1,
+      "seconds": 0.004530374997557374,
+      "similarity": 0.5773502691896258,
+      "span_score": -2.9590792655944824,
+      "start": 0,
+      "text": "Lectures are recorded for all students.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "Which language is used for lectures?",
+    "condition": "Missing",
+    "text": "The kitchen serves dinner.",
+    "gold": null,
+    "best": null
+  },
+  {
+    "question": "What is the registration deadline?",
+    "condition": "Sufficient",
+    "text": "The registration deadline is 15 June.",
+    "gold": "15 June",
+    "best": {
+      "answer": "15 June",
+      "end": 36,
+      "file": "guide.txt",
+      "margin": 16.35403275489807,
+      "null_score": -3.8977816104888916,
+      "page": 1,
+      "seconds": 0.004410083998664049,
+      "similarity": 0.7071067811865475,
+      "span_score": 12.45625114440918,
+      "start": 29,
+      "text": "The registration deadline is 15 June.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the registration deadline?",
+    "condition": "Incomplete",
+    "text": "Registration is open to everyone.",
+    "gold": null,
+    "best": {
+      "answer": "Registration is open to everyone",
+      "end": 32,
+      "file": "guide.txt",
+      "margin": -14.117419719696045,
+      "null_score": 7.735950469970703,
+      "page": 1,
+      "seconds": 0.00397004199840012,
+      "similarity": 0.7071067811865475,
+      "span_score": -6.381469249725342,
+      "start": 0,
+      "text": "Registration is open to everyone.",
+      "windows": 1
+    }
+  },
+  {
+    "question": "What is the registration deadline?",
+    "condition": "Missing",
+    "text": "A shuttle leaves every hour.",
+    "gold": null,
+    "best": null
+  }
+]
