@@ -12,21 +12,37 @@ with sync_playwright() as s:
     browser = s.chromium.launch(executable_path=os.getenv("BROWSER_BIN"))
     p = browser.new_page()
     p.goto(f"http://127.0.0.1:{server.server_port}")
-    for files, q, expected in [
-        (
-            ["samples/check.pdf", "samples/Admissions.txt"],
-            "What is the housing deposit?",
-            "950 yuan",
-        ),
-        ([], "How much is the monthly housing rent?", "ABSTAINED"),
+    # This PDF candidate scores about 5.96, just below the default cutoff.
+    docs = ["samples/check.pdf", "samples/Admissions.txt"]
+    deposit = "What is the housing deposit?"
+    slider = p.locator("[name=t]")
+    assert slider.input_value() == "6"
+    for files, q, cutoff, expected in [
+        (docs, deposit, "6", None),
+        (docs, deposit, "0", "950 yuan"),
+        ([], "How much is the monthly housing rent?", "6", None),
     ]:
         p.locator("[type=file]").set_input_files(files)
         p.locator("[name=q]").fill(q)
-        p.locator("button").first.click()
-        p.get_by_text(expected, exact=True).first.wait_for(timeout=120000)
+        slider.fill(cutoff)
+        with p.expect_response("**/ask", timeout=120000) as pending:
+            p.locator("form button").first.click()
+        response = pending.value
+        assert response.ok, response.text()
+        result = response.json()
+        assert result["threshold"] == float(cutoff)
+        assert result["answer"] == expected, (q, cutoff, result)
+        card = p.locator("#result article")
+        card.wait_for()
         if files:
-            assert "Page 2" in p.locator("article").inner_text()
-            assert p.locator("mark").inner_text() == expected
+            assert "Page 2" in card.inner_text()
+            assert result["best"]["answer"] == "950 yuan"
+        if expected:
+            assert card.locator("h2").inner_text() == expected
+            assert card.locator("mark").inner_text() == expected
+        else:
+            assert card.locator("b").inner_text() == "ABSTAINED"
+            assert card.locator("mark").count() == 0
     print("Browser QA passed", flush=True)
     p.locator('a[href="/comparison"]').click()
     p.wait_for_selector("tbody tr")
