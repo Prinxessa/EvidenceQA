@@ -55,5 +55,24 @@ with sync_playwright() as s:
     p.locator("input").press("ArrowRight")
     assert p.locator("output").inner_text() == "1"
     print("Dashboard passed")
+    p.set_viewport_size({"width": 375, "height": 800})
+    p.goto(f"http://127.0.0.1:{server.server_port}/docs/index.html")
+    assert p.locator("#passage mark").inner_text() == "Maple Hall"
+    p.get_by_text("Incomplete", exact=True).click()
+    assert "4.80" in p.locator("#score").inner_text()
+    p.get_by_text("Missing", exact=True).click()
+    assert p.locator("#score").inner_text() == "NO KEYWORD MATCH"
+    previous = p.locator("html").get_attribute("data-theme")
+    p.locator("#theme").click()
+    current = p.locator("html").get_attribute("data-theme")
+    assert current != previous
+    assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    p.locator('a[href="comparison.html#explore"]').click()
+    p.wait_for_selector("#readout")
+    assert p.locator("html").get_attribute("data-theme") == current
+    assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    p.locator("#slider").press("ArrowRight")
+    assert "Cutoff 3 " in p.locator("#readout").inner_text()
+    print("Mobile demo passed")
     browser.close()
 server.shutdown()

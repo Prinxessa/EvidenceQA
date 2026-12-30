@@ -8,6 +8,8 @@ Search English PDFs and text files, compare two local readers, and inspect the s
 
 **[Open the live demo](https://prinxessa.github.io/EvidenceQA/)** · [Inspect individual decisions](https://prinxessa.github.io/EvidenceQA/comparison.html#explore)
 
+Switch between sufficient, incomplete and missing evidence on the homepage. On the comparison chart, hover to preview a cutoff or tap to apply it. Keyboard users can adjust the margin slider with the arrow keys. The theme follows your device until you choose light or dark mode.
+
 **Offline replay** · [Download the project ZIP](https://github.com/Prinxessa/EvidenceQA/archive/refs/heads/main.zip), extract it and open `docs/index.html`. Switch between complete, incomplete and missing evidence, then adjust the threshold on saved predictions. No Python installation required.
 
 <details>

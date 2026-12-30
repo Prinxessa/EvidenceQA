@@ -6,7 +6,8 @@ table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:ta
 #example{background:#f3f6f1;border-left:4px solid #116253;padding:16px;margin:16px 0;overflow-wrap:anywhere}
 #example h3{margin:6px 0;font-size:1.2rem}#example p{margin:6px 0}button:disabled{opacity:.45;cursor:default}
 </style>
-<b>EvidenceQA　 /　 Reader comparison</b>
+<link rel="stylesheet" href="docs/theme.css"><script src="docs/theme.js"></script>
+<header class="mast"><a class="logo" href="docs/index.html">EvidenceQA</a><a href="docs/lab.html">Evidence lab</a><a href="docs/comparison.html">Readers</a></header>
 <h1>How much should a reader answer?</h1>
 <p>Two readers saw the same reference passages. We chose cutoffs on 300 questions, then evaluated 2,000 separate questions from different articles. Half have no answer in the given passage. This experiment excludes document search.</p>
 <section><h2>Compare decisions</h2>
@@ -17,7 +18,7 @@ table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:ta
 <section><h2>Explore the cost of refusing</h2>
 <label>Margin <input id=slider type=range min=-25 max=25 value=2> <output id=value>2</output></label>
 <p id=summary></p>
-<svg viewBox="0 0 820 235" role="img" aria-label="Accuracy and coverage by threshold"></svg>
+<div class="chart"><svg viewBox="0 0 820 235" role="img" aria-label="Accuracy and coverage by threshold"></svg></div><div id="readout"></div><small>Hover to preview a cutoff. Tap the graph or use the slider to apply it.</small>
 <small>Green shows correct decisions. Rust shows questions answered. Each curve spans thresholds −25 to 25. The vertical marker follows the slider. Moving it explores the held-out examples and does not recalibrate the models.</small></section>
 <section id="explore"><h2>Which answers changed?</h2>
 <p>Compare the slider above with a cutoff of zero. A reader returns its candidate only when the margin exceeds the cutoff.</p>
@@ -78,7 +79,23 @@ function inspect(){
   add(box,'p','Candidate · '+answer)
   add(box,'strong','At 0 · '+decision(0)+' → At '+t+' · '+decision(t))
 }
-function update(){position=0;draw();inspect()}
+function update(){position=0;draw();inspect();preview(+get('slider').value)}
+const graph=document.querySelector('svg')
+function preview(t){
+  const values=['MiniLM','RoBERTa'].map(name=>{
+    const r=data.curves[name][t+25]
+    return name+' '+r.accuracy+'% correct / '+r.coverage+'% answered'
+  })
+  get('readout').textContent='Cutoff '+t+' · '+values.join(' · ')
+}
+function thresholdAt(event){
+  const x=new DOMPoint(event.clientX,event.clientY).matrixTransform(graph.getScreenCTM().inverse()).x
+  return Math.min(25,Math.max(-25,Math.round((x-(x<425?50:460))/6.8)-25))
+}
+graph.style.cursor='crosshair'
+graph.onpointermove=e=>preview(thresholdAt(e))
+graph.onpointerleave=()=>preview(+get('slider').value)
+graph.onclick=e=>{get('slider').value=thresholdAt(e);update()}
 get('slider').oninput=get('reader').onchange=get('filter').onchange=update
 get('reset').onclick=()=>{get('slider').value=2;update()}
 get('prev').onclick=()=>{position--;inspect()}

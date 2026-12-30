@@ -13,6 +13,13 @@ app.config.update(
 )
 
 
+@app.get("/docs/<name>")
+def demo_asset(name):
+    if name not in {"theme.css", "theme.js", "index.html", "lab.html", "comparison.html"}:
+        return "", 404
+    return send_file(Path("docs") / name)
+
+
 @app.get("/")
 def home():
     return send_file("index.html")

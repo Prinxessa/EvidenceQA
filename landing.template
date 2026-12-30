@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EvidenceQA · Interactive study</title>
+<link rel="stylesheet" href="theme.css"><script src="theme.js"></script>
+<style>
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:4vh 0}
+h1{font-size:clamp(48px,6vw,82px);margin:20px 0}em{color:var(--green)}
+small{font:600 12px system-ui;letter-spacing:.13em}blockquote{padding:18px;margin:20px 0;font:21px/1.5 Georgia}
+#verdict{font:32px Georgia;margin:10px 0}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-top:18px}
+.tabs button{padding:9px 12px}#note{min-height:3em}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px}.paths a{border-top:1px solid var(--line);padding:25px 0;text-decoration:none;color:inherit}
+.paths a:hover h2,.paths b{color:var(--green)}.paths h2{margin-top:14px}footer{border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:800px){main,.paths{grid-template-columns:1fr;gap:0}main{padding:0}.panel{margin:25px 0}.tabs button{padding:8px;font-size:12px}}
+</style>
+<header class="mast"><a class="logo" href="index.html">EvidenceQA</a><a href="https://github.com/Prinxessa/EvidenceQA">GitHub ↗</a></header>
+<main><div><small>DOCUMENT QUESTION ANSWERING</small>
+<h1>When should AI say <em>“I don’t know”?</em></h1>
+<p>Remove a detail from a document. See when the reader stops answering and what it risks when it keeps guessing.</p>
+<a class="action" href="comparison.html#explore">Inspect 2,000 decisions →</a></div>
+<div class="panel"><small>TRY IT · RECORDED MINILM PREDICTIONS</small>
+<h2 style="margin-top:16px">Where will interviews take place?</h2>
+<div class="tabs"><button>Sufficient</button><button>Incomplete</button><button>Missing</button></div>
+<div aria-live="polite"><blockquote id="passage"></blockquote><small id="score"></small><div id="verdict"></div><div class="muted" id="note"></div></div></div></main>
+<div class="paths">
+<a href="lab.html"><small>01 / EVIDENCE LAB</small><h2>Change the evidence ↗</h2>Compare four decision rules across 36 trials with complete, partial or unrelated documents.</a>
+<a href="comparison.html"><small>02 / READER COMPARISON</small><h2>Adjust the threshold ↗</h2>Compare MiniLM and RoBERTa. Find the correct answers that a stricter cutoff would hide.</a>
+</div><footer class="muted">This demo replays saved results in your browser. To ask questions about your own files, <a href="https://github.com/Prinxessa/EvidenceQA#start-here">run the app locally</a>.</footer>
+<script>
+const examples=__EXAMPLES__
+const controls=document.querySelectorAll('.tabs button')
+function show(i){
+  controls.forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+  const {text,best}=examples[i], answer=best && best.margin>6
+  const el=id=>document.getElementById(id)
+  const source=el('passage')
+  source.textContent=text
+  if(answer){
+    const mark=document.createElement('mark')
+    mark.textContent=best.answer
+    source.replaceChildren(text.slice(0,best.start),mark,text.slice(best.end))
+  }
+  el('score').textContent=best?'MARGIN '+best.margin.toFixed(2)+' / CUTOFF 6':'NO KEYWORD MATCH'
+  el('verdict').textContent=answer?best.answer:'I don’t know'
+  el('note').textContent=['The passage names the interview location.','The candidate “April” falls below the cutoff. It gives a month, but the question asks for a place.','Search found no matching passage. The reader never ran.'][i]
+}
+controls.forEach((b,i)=>b.onclick=()=>show(i))
+show(0)
+</script></html>

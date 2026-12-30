@@ -11,8 +11,9 @@ article{padding:14px;border:1px solid #dce6df;border-radius:12px;overflow-wrap:a
 strong{display:block;font:23px Georgia;margin:10px 0}.bad{color:#a13c23}.good{color:#12635a}
 i{display:block;height:12px;background:var(--color);border-radius:4px;margin:4px 0 14px}
 </style>
-<b>EVIDENCEQA　 /　 EXPERIMENT REPLAY</b>
-<h1>When Should AI Say “I Don’t Know”?<br>Evaluating Abstention in Document Question Answering</h1>
+<link rel="stylesheet" href="docs/theme.css"><script src="docs/theme.js"></script>
+<header class="mast"><a class="logo" href="docs/index.html">EvidenceQA</a><a href="docs/lab.html">Evidence lab</a><a href="docs/comparison.html">Readers</a></header>
+<h1>Evidence lab</h1>
 <p>Can the assistant avoid unsupported answers while still answering questions that the document resolves?</p>
 <section><h2>One question, three documents</h2>
 <label for=q>Choose a question</label><select id=q></select>
@@ -35,7 +36,12 @@ condition=j
 buttons('choices',['Sufficient','Incomplete','Missing'],j,show)
 let r=cases[get('q').selectedIndex*3+j]
 get('doc').textContent=r.text
-get('gold').textContent='Expected · '+(r.gold||'Abstain')+'　 /　'+(r.best?'Candidate margin '+r.best.margin.toFixed(2):'No matching passage')
+if(r.best){
+  const b=r.best, mark=document.createElement('mark')
+  mark.textContent=b.answer
+  get('doc').replaceChildren(r.text.slice(0,b.start),mark,r.text.slice(b.end))
+}
+get('gold').textContent='Highlight shows the proposed candidate. Expected · '+(r.gold||'Abstain')+'　 /　'+(r.best?'Candidate margin '+r.best.margin.toFixed(2):'No matching passage')
 let box=get('decisions');box.replaceChildren()
 r.decisions.forEach(([a,why],i)=>{let card=add(box,'article','');add(card,'small',data.Controlled[i].policy);add(card,'strong',a||'I don’t know');add(card,'p',a===r.gold?'Correct':'Mismatch',a===r.gold?'good':'bad');add(card,'small',why)})
 }

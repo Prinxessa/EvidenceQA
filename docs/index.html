@@ -1,22 +1,48 @@
 <!doctype html>
-<html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EvidenceQA · Interactive study</title>
+<link rel="stylesheet" href="theme.css"><script src="theme.js"></script>
 <style>
-*{box-sizing:border-box}body{background:#f6f5ee;color:#153e36;font:17px/1.55 system-ui;margin:6vh auto;width:min(92%,960px)}
-nav{display:flex;justify-content:space-between;border-bottom:1px solid #9bb5a9;padding-bottom:18px}
-a{color:#056958}h1,h2{font:normal clamp(32px,5vw,64px)/1.1 Georgia;margin:20px 0}
-h2{font-size:28px}p{max-width:65ch}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin:32px 0}
-main a{border:1px solid #cad6cb;border-radius:18px;background:white;padding:26px;text-decoration:none;color:inherit}
-main a:hover,main a:focus-visible{border-color:#056958;background:#eef9ef}strong{color:#056958}small{letter-spacing:.1em}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:4vh 0}
+h1{font-size:clamp(48px,6vw,82px);margin:20px 0}em{color:var(--green)}
+small{font:600 12px system-ui;letter-spacing:.13em}blockquote{padding:18px;margin:20px 0;font:21px/1.5 Georgia}
+#verdict{font:32px Georgia;margin:10px 0}.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-top:18px}
+.tabs button{padding:9px 12px}#note{min-height:3em}
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:24px}.paths a{border-top:1px solid var(--line);padding:25px 0;text-decoration:none;color:inherit}
+.paths a:hover h2,.paths b{color:var(--green)}.paths h2{margin-top:14px}footer{border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:800px){main,.paths{grid-template-columns:1fr;gap:0}main{padding:0}.panel{margin:25px 0}.tabs button{padding:8px;font-size:12px}}
 </style>
-<nav><b>EvidenceQA</b><a href="https://github.com/Prinxessa/EvidenceQA">Source code ↗</a></nav>
-<h1>When should AI say<br>“I don’t know”?</h1>
-<p>Try removing a fact from a document, then see how changing the answer threshold affects two readers. This interactive replay uses saved predictions. It runs in your browser without uploads or model downloads.</p>
-<main>
-<a href="lab.html"><small>01 / EVIDENCE LAB</small><h2>Change the document</h2><p>Ask where interviews happen. Switch from a complete passage to one that gives only the month. Which rules catch the mistake?</p><strong>Explore 36 trials →</strong></a>
-<a href="comparison.html"><small>02 / READER COMPARISON</small><h2>Adjust the threshold</h2><p>Compare MiniLM and RoBERTa on 2,000 questions. See exactly which answers change, then compare each candidate with its reference.</p><strong>Compare readers →</strong></a>
-</main>
-<p>To ask your own questions, follow the <a href="https://github.com/Prinxessa/EvidenceQA#start-here">local setup instructions</a>. The experimental hybrid search is available in the local app.</p>
-</html>
+<header class="mast"><a class="logo" href="index.html">EvidenceQA</a><a href="https://github.com/Prinxessa/EvidenceQA">GitHub ↗</a></header>
+<main><div><small>DOCUMENT QUESTION ANSWERING</small>
+<h1>When should AI say <em>“I don’t know”?</em></h1>
+<p>Remove a detail from a document. See when the reader stops answering and what it risks when it keeps guessing.</p>
+<a class="action" href="comparison.html#explore">Inspect 2,000 decisions →</a></div>
+<div class="panel"><small>TRY IT · RECORDED MINILM PREDICTIONS</small>
+<h2 style="margin-top:16px">Where will interviews take place?</h2>
+<div class="tabs"><button>Sufficient</button><button>Incomplete</button><button>Missing</button></div>
+<div aria-live="polite"><blockquote id="passage"></blockquote><small id="score"></small><div id="verdict"></div><div class="muted" id="note"></div></div></div></main>
+<div class="paths">
+<a href="lab.html"><small>01 / EVIDENCE LAB</small><h2>Change the evidence ↗</h2>Compare four decision rules across 36 trials with complete, partial or unrelated documents.</a>
+<a href="comparison.html"><small>02 / READER COMPARISON</small><h2>Adjust the threshold ↗</h2>Compare MiniLM and RoBERTa. Find the correct answers that a stricter cutoff would hide.</a>
+</div><footer class="muted">This demo replays saved results in your browser. To ask questions about your own files, <a href="https://github.com/Prinxessa/EvidenceQA#start-here">run the app locally</a>.</footer>
+<script>
+const examples=[{"text": "Interviews will take place in April at Maple Hall.", "best": {"answer": "Maple Hall", "end": 49, "file": "guide.txt", "margin": 14.103585720062256, "null_score": -2.201415538787842, "page": 1, "seconds": 0.0303855839993048, "similarity": 0.6324555320336758, "span_score": 11.902170181274414, "start": 39, "text": "Interviews will take place in April at Maple Hall.", "windows": 1}}, {"text": "Interviews will take place in April.", "best": {"answer": "April", "end": 35, "file": "guide.txt", "margin": 4.795378923416138, "null_score": 0.9369814395904541, "page": 1, "seconds": 0.00781345900031738, "similarity": 0.816496580927726, "span_score": 5.732360363006592, "start": 30, "text": "Interviews will take place in April.", "windows": 1}}, {"text": "The library closes at noon.", "best": null}]
+const controls=document.querySelectorAll('.tabs button')
+function show(i){
+  controls.forEach((button,j)=>button.setAttribute('aria-pressed',i===j))
+  const {text,best}=examples[i], answer=best && best.margin>6
+  const el=id=>document.getElementById(id)
+  const source=el('passage')
+  source.textContent=text
+  if(answer){
+    const mark=document.createElement('mark')
+    mark.textContent=best.answer
+    source.replaceChildren(text.slice(0,best.start),mark,text.slice(best.end))
+  }
+  el('score').textContent=best?'MARGIN '+best.margin.toFixed(2)+' / CUTOFF 6':'NO KEYWORD MATCH'
+  el('verdict').textContent=answer?best.answer:'I don’t know'
+  el('note').textContent=['The passage names the interview location.','The candidate “April” falls below the cutoff. It gives a month, but the question asks for a place.','Search found no matching passage. The reader never ran.'][i]
+}
+controls.forEach((b,i)=>b.onclick=()=>show(i))
+show(0)
+</script></html>
